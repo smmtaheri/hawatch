@@ -62,7 +62,7 @@ export function WeekForecastPage({kind}:{kind:'point'|'route'}){
  // Selection URL changes do not remount the renderer or fetch weather.
  // eslint-disable-next-line react-hooks/exhaustive-deps
  },[data,kind,slug,navigate]);
- if(missing)return <NotFoundPage title={kind==='point'?'نقطه پیدا نشد':'مسیر پیدا نشد'}/>;
+ if(missing)return <NotFoundPage title="صفحه پیدا نشد"/>;
  const routeQuery=new URLSearchParams(params);routeQuery.delete('past_program');
  return <PageShell className={kind==='route'?'route-page':'point-page'} back showInitialContent={!data} loadingState={data?'ready':error?'error':'loading'} attribution={data?.attribution}>
   {params.get('past_program')==='1'||(data&&params.get('date')&&params.get('date')!<data.range_start)?<p role="status">تاریخ این برنامه گذشته است؛ پیش‌بینی امروز نمایش داده می‌شود.</p>:null}

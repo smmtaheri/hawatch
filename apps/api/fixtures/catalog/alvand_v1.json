@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-alvand-catalog-v1",
   "weather_points": {
     "alvand-ganjnameh-trailhead": {
-      "name": "پارکینگ گنجنامه؛ مبدأ صعود الوند",
-      "page_name": "پارکینگ گنجنامه؛ مبدأ مسیر قلهٔ الوند",
-      "short_label": "مبدأ گنجنامه",
+      "name": "پارکینگ گنجنامه",
+      "page_name": "پارکینگ گنجنامه",
+      "short_label": "گنجنامه",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["گنجنامه", "مبدأ الوند", "پارکینگ گنجنامه", "Alvand Ganjnameh trailhead"],
@@ -152,7 +152,7 @@
     "tile_name": "الوند",
     "name": "قلهٔ الوند",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "الوند · همدان",
     "elevation_m": 3306,

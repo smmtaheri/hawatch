@@ -29,9 +29,9 @@
       "region": "فومن · گیلان"
     },
     "qaleh-roudkhan-abbar-trailhead": {
-      "name": "مبدأ کوهستانی مسیر آب‌بر",
-      "page_name": "مبدأ کوهستانی مسیر آب‌بر به قلعهٔ رودخان",
-      "short_label": "مبدأ مسیر آب‌بر",
+      "name": "سه‌راه دیزاب",
+      "page_name": "سه‌راه دیزاب",
+      "short_label": "سه‌راه دیزاب",
       "place_type": "trailhead",
       "category_key": "landmark",
       "aliases": ["سه‌راه دیزاب", "مبدأ دیزاب", "Abbar route trailhead"],
@@ -185,7 +185,7 @@
       "title": "آب‌بر تا قلعهٔ رودخان",
       "subtitle": "پیمایش طولانی کوهستانی؛ بخش پیاده از سه‌راه دیزاب تا قلعه",
       "trail_label": "مسیر آب‌بر–دیزاب–قلعهٔ رودخان",
-      "origin": "مبدأ کوهستانی نزدیک سه‌راه دیزاب",
+      "origin": "سه‌راه دیزاب",
       "target_label": "قلعهٔ رودخان",
       "region": "آب‌بر · شفت · فومن · گیلان",
       "featured": true,

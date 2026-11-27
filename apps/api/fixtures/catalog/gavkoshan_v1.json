@@ -37,7 +37,7 @@
     },
     "gavkoshan-shahkouh-trailhead": {
       "name": "پای‌کار شاهکوه سفلی",
-      "page_name": "پای‌کار شاهکوه سفلی؛ مبدأ مسیر گاوکشان",
+      "page_name": "پای‌کار شاهکوه سفلی",
       "short_label": "پای‌کار شاهکوه",
       "place_type": "trailhead",
       "aliases": [
@@ -91,7 +91,7 @@
     },
     "gavkoshan-tang-zendan-trailhead": {
       "name": "پای‌کار تنگهٔ زندان گاوکشان",
-      "page_name": "پای‌کار تنگهٔ زندان؛ مبدأ مسیر گاوکشان",
+      "page_name": "پای‌کار تنگهٔ زندان",
       "short_label": "تنگهٔ زندان",
       "place_type": "trailhead",
       "aliases": [
@@ -270,7 +270,7 @@
     "tile_name": "گاوکشان",
     "name": "قلهٔ گاوکشان",
     "short_category": "قله",
-    "category": "قله و مسیرهای البرز شرقی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز شرقی · گلستان و سمنان",
     "elevation_m": 3813,

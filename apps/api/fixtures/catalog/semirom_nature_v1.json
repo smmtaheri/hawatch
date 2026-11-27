@@ -4,7 +4,7 @@
   "weather_points": {
     "ab-malakh-waterfall": {
       "name": "آبشار آب‌ملخ",
-      "page_name": "آب‌وهوای آبشار آب‌ملخ سمیرم",
+      "page_name": "آبشار آب‌ملخ سمیرم",
       "short_label": "آبشار آب‌ملخ",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -43,7 +43,7 @@
     },
     "semirom-waterfall": {
       "name": "آبشار سمیرم",
-      "page_name": "آب‌وهوای آبشار سمیرم",
+      "page_name": "آبشار سمیرم",
       "short_label": "آبشار سمیرم",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -79,7 +79,7 @@
     },
     "bibi-seyedan-waterfall": {
       "name": "آبشار بی‌بی‌سیدان",
-      "page_name": "آب‌وهوای آبشار بی‌بی‌سیدان",
+      "page_name": "آبشار بی‌بی‌سیدان",
       "short_label": "آبشار بی‌بی‌سیدان",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -117,7 +117,7 @@
     },
     "cheshmeh-naz-vanak": {
       "name": "چشمهٔ ناز ونک",
-      "page_name": "آب‌وهوای چشمهٔ ناز ونک",
+      "page_name": "چشمهٔ ناز ونک",
       "short_label": "چشمهٔ ناز ونک",
       "place_type": "spring",
       "category_key": "spring",
@@ -155,7 +155,7 @@
     },
     "dangezlu-cave": {
       "name": "غار دنگزلو",
-      "page_name": "آب‌وهوای غار دنگزلو",
+      "page_name": "غار دنگزلو",
       "short_label": "غار دنگزلو",
       "place_type": "technical_point",
       "category_key": "cave",

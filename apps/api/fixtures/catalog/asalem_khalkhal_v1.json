@@ -3,7 +3,7 @@
   "weather_points": {
     "khalkhal-city": {
       "name": "شهر خلخال",
-      "page_name": "خلخال؛ مبدأ مسیر اسالم",
+      "page_name": "خلخال",
       "short_label": "خلخال",
       "place_type": "city",
       "aliases": ["خلخال", "Khalkhal"],
@@ -20,7 +20,7 @@
       "elevation_source": "مرکز شهر از OpenStreetMap؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "city",
-      "category": "شهر و مسیر اسالم",
+      "category": "",
       "region": "خلخال · اردبیل",
       "seo": {
         "title": "آب‌وهوای شهر خلخال؛ دما، باد و بارش | هواچ",
@@ -46,7 +46,7 @@
       "elevation_source": "مرکز شهر از OpenStreetMap؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "city",
-      "category": "شهر و مسیر اسالم",
+      "category": "",
       "region": "اسالم · گیلان",
       "seo": {
         "title": "آب‌وهوای شهر اسالم؛ دما، باد و بارش | هواچ",
@@ -55,7 +55,7 @@
     },
     "andabil-village": {
       "name": "روستای اندبیل خلخال",
-      "page_name": "روستای اندبیل؛ مبدأ مسیر اسالم–خلخال",
+      "page_name": "روستای اندبیل",
       "short_label": "روستای اندبیل",
       "place_type": "village",
       "aliases": ["اندبیل", "خانندبیل شرقی", "Andabil village"],
@@ -72,7 +72,7 @@
       "elevation_source": "مرکز روستا از IranGaah؛ مبدأ ترک در میرعادل/پارکینگ چند کیلومتر دورتر است و به‌عنوان trailhead جدا و noindex ثبت شده.",
       "climate": "forest_fog",
       "category_key": "village",
-      "category": "روستاهای مسیر اسالم–خلخال",
+      "category": "",
       "region": "خلخال · اردبیل"
     },
     "andabil-miradel-trailhead": {
@@ -94,7 +94,7 @@
       "elevation_source": "مختصات شروع مشترک چهار ترک مستقل؛ فاصله از مرکز روستا مستلزم نقطهٔ access جداست.",
       "climate": "forest_fog",
       "category_key": "trailhead",
-      "category": "نقاط مسیر اسالم–خلخال",
+      "category": "",
       "region": "خلخال · اردبیل"
     },
     "giyore": {
@@ -116,7 +116,7 @@
       "elevation_source": "waypoint گیوره در ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر اسالم–خلخال",
+      "category": "",
       "region": "خلخال · اردبیل"
     },
     "kri": {
@@ -138,7 +138,7 @@
       "elevation_source": "waypoint کری در ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر اسالم–خلخال",
+      "category": "",
       "region": "خلخال · اردبیل"
     },
     "vilmeh-harakhuni": {
@@ -160,7 +160,7 @@
       "elevation_source": "مختصات مشترک waypointهای ویلمه و هره‌خونی؛ فاصلهٔ چندمتری آن‌ها طبق قاعدهٔ duplicate با یک نقطهٔ canonical ادغام شده است.",
       "climate": "forest_fog",
       "category_key": "village",
-      "category": "روستاهای مسیر اسالم–خلخال",
+      "category": "",
       "region": "خلخال · اردبیل"
     },
     "nav-village": {
@@ -182,7 +182,7 @@
       "elevation_source": "ناو بالا و پایین در ترک‌ها کمتر از ۱۰۰ متر فاصله دارند و به‌عنوان بافت روستایی واحد با مختصات canonical ناو پایین ادغام شدند.",
       "climate": "forest_fog",
       "category_key": "village",
-      "category": "روستاهای مسیر اسالم–خلخال",
+      "category": "",
       "region": "خلخال · اردبیل"
     },
     "khelian-village": {
@@ -204,7 +204,7 @@
       "elevation_source": "مختصات waypoint روستای خلیان از دو منبع مسیر؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "village",
-      "category": "روستاهای مسیر اسالم–خلخال",
+      "category": "",
       "region": "اسالم · گیلان"
     },
     "daryaben-waterfall": {
@@ -270,7 +270,7 @@
       "elevation_source": "waypoint چشمهٔ زیر درخت در دو ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "spring",
-      "category": "نقاط مسیر اسالم–خلخال",
+      "category": "",
       "region": "اسالم · گیلان"
     }
   },
@@ -308,8 +308,8 @@
     "slug": "khalkhal-city",
     "tile_name": "خلخال",
     "name": "شهر خلخال",
-    "short_category": "شهر و مسیر جنگلی",
-    "category": "شهر و مسیر اسالم",
+    "short_category": "",
+    "category": "",
     "category_key": "city",
     "region": "خلخال · اردبیل",
     "latitude": 37.6192217,

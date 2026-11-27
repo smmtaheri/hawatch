@@ -26,9 +26,9 @@
       "climate": "alpine"
     },
     "bisotun-mishri-trailhead": {
-      "name": "مبدأ مسیر میشه‌ری بیستون",
-      "page_name": "مبدأ مسیر میشه‌ری بیستون",
-      "short_label": "مبدأ مسیر میشه‌ری بیستون",
+      "name": "میشه‌ری بیستون",
+      "page_name": "میشه‌ری بیستون",
+      "short_label": "میشه‌ری",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["میشه‌ری بیستون", "میشه ری بیستون", "Bisotun Mishri trailhead"],
@@ -79,7 +79,7 @@
       "title": "مسیر میشه‌ری تا قلهٔ بیستون کرمانشاه",
       "subtitle": "پیمایش میشه‌ری، دشت میدان بیستون و یال قله تا قلهٔ بیستون کرمانشاه",
       "trail_label": "میشه‌ری تا بیستون",
-      "origin": "مبدأ مسیر میشه‌ری بیستون",
+      "origin": "میشه‌ری",
       "target_label": "قلهٔ بیستون کرمانشاه",
       "region": "بیستون · کرمانشاه · زاگرس",
       "featured": true,

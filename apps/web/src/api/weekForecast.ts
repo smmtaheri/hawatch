@@ -78,7 +78,7 @@ function requestWeek(kind: string, slug: string): Promise<Week> {
   const url = `/api/v1/${kind === 'point' ? 'points' : 'routes'}/${encodeURIComponent(slug)}/forecast/week/`;
   const response = takeInitialPageRequest(url, 'omit') ?? fetch(url, { credentials: 'omit', cache: 'no-cache' });
   const request = response.then(async r => {
-    if (!r.ok) throw Object.assign(new Error(r.status === 404 ? 'نقطه یا مسیر پیدا نشد' : 'دریافت پیش‌بینی ممکن نشد'), { status: r.status });
+    if (!r.ok) throw Object.assign(new Error(r.status === 404 ? 'صفحه پیدا نشد' : 'دریافت پیش‌بینی ممکن نشد'), { status: r.status });
     const data = await r.json() as Week;
     if (data.schema_version !== 'week-2') throw new Error('نسخهٔ دادهٔ پیش‌بینی پشتیبانی نمی‌شود');
     const age = Number(r.headers.get('Age') || 0);

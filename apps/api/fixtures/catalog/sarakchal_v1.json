@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-sarakchal-catalog-v1",
   "weather_points": {
     "sarakchal-sepidestan-trailhead": {
-      "name": "روستای سپیدستان؛ مبدأ مسیر سرکچال",
-      "page_name": "روستای سپیدستان؛ مبدأ مسیر قلهٔ سرکچال",
-      "short_label": "مبدأ سپیدستان",
+      "name": "روستای سپیدستان",
+      "page_name": "روستای سپیدستان",
+      "short_label": "سپیدستان",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["سپیدستان شمشک", "شمشک بالا", "مبدأ سرکچال", "Sepidestan Sarakchal trailhead"],
@@ -179,7 +179,7 @@
     "tile_name": "سرکچال",
     "name": "قلهٔ سرکچال ۳",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · شمشک",
     "elevation_m": 4187,

@@ -3,7 +3,7 @@
   "weather_points": {
     "alimestan-village": {
       "name": "روستای الیمستان",
-      "page_name": "روستای الیمستان؛ مبدأ جنگل و قلهٔ امام‌زاده قاسم",
+      "page_name": "روستای الیمستان",
       "short_label": "روستای الیمستان",
       "place_type": "village",
       "aliases": ["روستا الیمستان", "روستای الیمستان", "Alimestan village"],
@@ -82,7 +82,7 @@
     },
     "alimestan-forest-trailhead": {
       "name": "پای‌کار جنگل الیمستان",
-      "page_name": "پای‌کار جنگل الیمستان؛ مبدأ مسیر قله",
+      "page_name": "پای‌کار جنگل الیمستان",
       "short_label": "پای‌کار الیمستان",
       "place_type": "trailhead",
       "aliases": [

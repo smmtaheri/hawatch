@@ -34,8 +34,8 @@
       }
     },
     "sultan-sanjar-majidabad-trailhead": {
-      "name": "مجیدآباد؛ مبدأ مسیر سلطان سنجر",
-      "page_name": "روستای مجیدآباد؛ مبدأ صعود سلطان سنجر",
+      "name": "مجیدآباد",
+      "page_name": "روستای مجیدآباد",
       "short_label": "مجیدآباد",
       "place_type": "village",
       "category_key": "village",
@@ -65,7 +65,7 @@
       "short_label": "دشت شمالی بز داغ",
       "place_type": "valley",
       "category_key": "landmark",
-      "category": "عارضه‌های مسیر سلطان سنجر",
+      "category": "",
       "region": "مجیدآباد · مرند · آذربایجان شرقی",
       "aliases": ["دشت بز داغ", "North Bozdagh Meadow"],
       "identity_summary": "دشت شمالی بز داغ در جبههٔ جنوبی سلطان سنجر؛ گزارش مسیر مجیدآباد آن را در زنجیرهٔ صعود پیش از یال و قله نام می‌برد و ترک اصلی از این ناحیه می‌گذرد.",

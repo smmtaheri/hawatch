@@ -3,7 +3,7 @@
   "weather_points": {
     "berenjestanak-dam": {
       "name": "سد برنجستانک",
-      "page_name": "آب‌وهوای سد برنجستانک",
+      "page_name": "سد برنجستانک",
       "short_label": "سد برنجستانک",
       "place_type": "landmark",
       "aliases": ["سد زمزم", "سد برنجستانک", "دریاچه سد زمزم", "Berenjestanak Dam"],
@@ -33,7 +33,7 @@
     },
     "berenjestanak-village": {
       "name": "روستای برنجستانک",
-      "page_name": "آب‌وهوای روستای برنجستانک",
+      "page_name": "روستای برنجستانک",
       "short_label": "برنجستانک",
       "place_type": "village",
       "aliases": ["برنجستانک", "برنجستانک پایین", "روستای برنجستانک", "برجستانک", "Berenjestanak"],
@@ -63,7 +63,7 @@
     },
     "berenjestanak-bala-village": {
       "name": "روستای برنجستانک بالا",
-      "page_name": "آب‌وهوای روستای برنجستانک بالا",
+      "page_name": "روستای برنجستانک بالا",
       "short_label": "برنجستانک بالا",
       "place_type": "village",
       "aliases": ["برنجستانک بالا", "روستای بالا برنجستانک", "Berenjestanak-e Bala"],
@@ -89,7 +89,7 @@
     },
     "golpol-lake": {
       "name": "دریاچه گل‌پل برنجستانک",
-      "page_name": "آب‌وهوای دریاچهٔ گل‌پل برنجستانک",
+      "page_name": "دریاچهٔ گل‌پل برنجستانک",
       "short_label": "دریاچه گل‌پل",
       "place_type": "lake",
       "aliases": ["گل پل", "دریاچه گل پل", "دریاچهٔ برنجستانک", "Golpol Lake"],
@@ -115,7 +115,7 @@
     },
     "beshel-village": {
       "name": "روستای بشل",
-      "page_name": "آب‌وهوای روستای بشل سوادکوه",
+      "page_name": "روستای بشل سوادکوه",
       "short_label": "بشل",
       "place_type": "village",
       "aliases": ["بشل", "روستای بشل", "Besh", "Beshel"],
@@ -141,7 +141,7 @@
     },
     "tirken-village": {
       "name": "روستای تیرکن",
-      "page_name": "آب‌وهوای روستای تیرکن سوادکوه",
+      "page_name": "روستای تیرکن سوادکوه",
       "short_label": "تیرکن",
       "place_type": "village",
       "aliases": ["تیرکن", "روستای تیرکن", "Tirken"],
@@ -167,7 +167,7 @@
     },
     "haft-abshar-tirken": {
       "name": "هفت آبشار تیرکن",
-      "page_name": "آب‌وهوای هفت آبشار تیرکن",
+      "page_name": "هفت آبشار تیرکن",
       "short_label": "هفت آبشار تیرکن",
       "place_type": "waterfall",
       "aliases": ["هفت آبشار", "هفت آبشار تیرکن", "آبشارهای تیرکن", "Haft Abshar Tirken"],

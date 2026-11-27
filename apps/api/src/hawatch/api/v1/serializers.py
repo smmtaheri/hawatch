@@ -33,7 +33,13 @@ from hawatch.integrations.weather.hazards import assessment, assess_records, val
 from hawatch.integrations.weather.ingest import latest_snapshot_metadata, snapshot_freshness
 from hawatch.modules.catalog.seed import refresh_if_bucket_changed
 from hawatch.modules.catalog.search_text import SearchQuery, point_search_terms
-from hawatch.modules.catalog.identity import category_key_for_point
+from hawatch.modules.catalog.identity import (
+    category_key_for_point,
+    public_category_label,
+    public_point_display_name,
+    public_point_name,
+    public_route_label,
+)
 from hawatch.modules.catalog.internal_links import (
     related_public_similar_destinations,
     similar_destinations_title,
@@ -135,10 +141,10 @@ def serialize_point_profile(point: WeatherPoint, *, include_routes: bool = False
     longitude = point.location.x if point.location else None
     data = {
         "slug": point.slug,
-        "tile_name": point.tile_name or point.short_label or point.name,
-        "name": point.page_name or point.name,
-        "short_category": point.short_category,
-        "category": point.category,
+        "tile_name": public_point_name(point.tile_name or point.short_label or point.name),
+        "name": public_point_display_name(point),
+        "short_category": public_category_label(point.short_category),
+        "category": public_category_label(point.category),
         "category_key": category_key_for_point(point.category_key, point.place_type),
         "place_type": point.place_type,
         "region": point.region,
@@ -172,10 +178,10 @@ def serialize_route_summary(route: Route, *, points=None) -> dict:
     timing_pending = not route_has_usable_timing(route, points)
     return {
         "slug": route.slug,
-        "title": route.title,
-        "trail_label": route.trail_label,
-        "origin": route.origin,
-        "target_label": route.target_label,
+        "title": public_route_label(route.title),
+        "trail_label": public_route_label(route.trail_label),
+        "origin": public_route_label(route.origin),
+        "target_label": public_route_label(route.target_label),
         "distance_km": distance_km,
         "distance_label": f"{to_fa_digits(distance_km)} km" if distance_km is not None else "—",
         "ascent_m": ascent_m,
@@ -193,11 +199,11 @@ def serialize_similar_destination(point: WeatherPoint) -> dict:
 
     return {
         "slug": point.slug,
-        "name": point.page_name or point.name,
-        "short_label": point.short_label or point.name,
+        "name": public_point_display_name(point),
+        "short_label": public_point_name(point.short_label or point.name),
         "place_type": point.place_type or "landmark",
-        "short_category": point.short_category or "",
-        "category": point.category or "",
+        "short_category": public_category_label(point.short_category),
+        "category": public_category_label(point.category),
         "category_key": category_key_for_point(point.category_key, point.place_type),
         "region": point.region or "",
         "elevation_m": point.elevation_m,
@@ -222,13 +228,13 @@ def serialize_route(route: Route) -> dict:
     seo = route_seo_copy(route, points=points)
     return {
         "slug": route.slug,
-        "title": route.title,
-        "subtitle": route.subtitle,
+        "title": public_route_label(route.title),
+        "subtitle": seo["subtitle"],
         "seo_title": seo["title"],
         "seo_description": seo["description"],
-        "trail_label": route.trail_label,
-        "origin": route.origin,
-        "target_label": route.target_label,
+        "trail_label": public_route_label(route.trail_label),
+        "origin": public_route_label(route.origin),
+        "target_label": public_route_label(route.target_label),
         "region": route.region,
         "distance_km": distance_km,
         "distance_label": f"{to_fa_digits(distance_km)} km" if distance_km is not None else "—",
@@ -276,7 +282,7 @@ def serialize_place_subject(
 ) -> dict:
     hero_image, hero_alt = place_hero_assets(weather_point)
     elev = elevation_m if elevation_m is not None else weather_point.elevation_m
-    name = display_name or weather_point.name
+    name = public_point_name(display_name or public_point_display_name(weather_point))
     slug = weather_point.slug
     region = weather_point.region
     category = weather_point.category
@@ -288,10 +294,10 @@ def serialize_place_subject(
         "weather_point_slug": weather_point.slug,
         "canonical_href": weather_point_canonical_href(weather_point),
         "name": name,
-        "page_name": weather_point.page_name or name,
-        "short_label": weather_point.short_label or name,
+        "page_name": public_point_display_name(weather_point),
+        "short_label": public_point_name(weather_point.short_label or name),
         "place_type": weather_point.place_type or "landmark",
-        "identity_summary": weather_point.identity_summary or "",
+        "identity_summary": "",
         "importance": weather_point.importance or "support",
         "name_status": weather_point.name_status or "descriptive",
         "source_urls": list(weather_point.source_urls or []),
@@ -304,7 +310,7 @@ def serialize_place_subject(
         "hero_image": hero_image,
         "hero_image_alt": hero_alt,
         "region": region,
-        "category": category,
+        "category": public_category_label(category),
         "seo_title": seo["title"],
         "seo_description": seo["description"],
         "seo_subtitle": seo["subtitle"],
@@ -401,7 +407,7 @@ def build_place_forecast(
                 "icon": "temperature",
                 "label": "دمای مطلق",
                 "value": f"{to_fa_digits(absolute_average)}°",
-                "note": "دمای واقعی در ارتفاع نقطه",
+                "note": "دمای واقعی در ارتفاع محل",
                 "color": "",
             },
             {
@@ -468,7 +474,7 @@ def build_place_forecast(
                 "icon": "cloud-base",
                 "label": "پایهٔ ابر",
                 "value": f"{to_fa_digits(cloud_base)} m" if cloud_base is not None else "نامشخص",
-                "note": "نسبت به ارتفاع نقطه" if cloud_base is not None else "از provider دریافت نشده",
+                "note": "نسبت به ارتفاع محل" if cloud_base is not None else "از provider دریافت نشده",
                 "color": "",
             },
             {
@@ -555,7 +561,7 @@ def serialize_point(point: RoutePoint) -> dict:
     location = point.effective_location
     if point.weather_point_id:
         href = weather_point_canonical_href(point.weather_point)
-        display_name = point.weather_point.short_label or point.name
+        display_name = public_point_name(point.weather_point.short_label or point.name)
     else:
         href = ""
         display_name = point.name
@@ -563,7 +569,7 @@ def serialize_point(point: RoutePoint) -> dict:
         "slug": point.slug,
         # Route timelines need the curated compact label; keep the full
         # WeatherPoint identity for search and its canonical detail page.
-        "name": display_name,
+        "name": public_point_name(display_name),
         "elevation_m": elevation,
         "elevation_label": f"{to_fa_digits(elevation)} m" if elevation is not None else "ارتفاع نامشخص",
         "base_minutes": point.base_minutes,
@@ -1040,7 +1046,7 @@ def route_forecast(route: Route, *, selected_date: date, period: str, start_minu
         duration = route_duration_minutes(route, speed, points=points) if route.one_way_minutes else None
         duration_label = format_duration(duration) if duration is not None else "—"
         arrival_label = finish_label
-        decision_title = f"با حرکت ساعت {start_label}، حدود {finish_label} به نقطه می‌رسی."
+        decision_title = f"با حرکت ساعت {start_label}، حدود {finish_label} به پایان مسیر می‌رسی."
 
     days = [day_payload(day, today) for day in day_window(today)]
     stats = [
@@ -1053,7 +1059,7 @@ def route_forecast(route: Route, *, selected_date: date, period: str, start_minu
             "value": f"{to_fa_digits(route.ascent_m)} m" if route.ascent_m is not None else "نامشخص",
         },
         {"label": "زمان تخمینی مسیر", "value": duration_label},
-        {"label": "رسیدن به نقطه", "value": arrival_label},
+        {"label": "پایان مسیر", "value": arrival_label},
     ]
     return {
         "route": _context["route"] if _context is not None else serialize_route(route),
@@ -1132,9 +1138,9 @@ def get_point(slug: str) -> WeatherPoint:
     try:
         point = WeatherPoint.objects.get(slug=slug, is_active=True)
     except WeatherPoint.DoesNotExist as exc:
-        raise NotFound({"detail": "نقطه پیدا نشد."}) from exc
+        raise NotFound({"detail": "صفحه پیدا نشد."}) from exc
     if not weather_point_is_active(point):
-        raise NotFound({"detail": "نقطه پیدا نشد."})
+        raise NotFound({"detail": "صفحه پیدا نشد."})
     return point
 
 
@@ -1142,11 +1148,11 @@ def get_weather_point(slug: str) -> WeatherPoint:
     try:
         point = WeatherPoint.objects.get(slug=slug)
     except WeatherPoint.DoesNotExist as exc:
-        raise NotFound({"detail": "نقطهٔ هواشناسی پیدا نشد."}) from exc
+        raise NotFound({"detail": "اطلاعات آب‌وهوا پیدا نشد."}) from exc
     if slug.startswith(("dest:", "route:")):
-        raise NotFound({"detail": "نقطه پیدا نشد."}) from None
+        raise NotFound({"detail": "صفحه پیدا نشد."}) from None
     if not weather_point_is_active(point):
-        raise NotFound({"detail": "نقطهٔ هواشناسی پیدا نشد."}) from None
+        raise NotFound({"detail": "اطلاعات آب‌وهوا پیدا نشد."}) from None
     return point
 
 
@@ -1154,11 +1160,11 @@ def serialize_weather_point(point: WeatherPoint) -> dict:
     return {
         "slug": point.slug,
         "weather_point_slug": point.slug,
-        "name": point.name,
-        "page_name": point.page_name or point.name,
-        "short_label": point.short_label or point.name,
+        "name": public_point_name(point.name),
+        "page_name": public_point_display_name(point),
+        "short_label": public_point_name(point.short_label or point.name),
         "place_type": point.place_type or "landmark",
-        "identity_summary": point.identity_summary or "",
+        "identity_summary": "",
         "importance": point.importance or "support",
         "name_status": point.name_status or "descriptive",
         "source_urls": list(point.source_urls or []),
@@ -1172,8 +1178,8 @@ def serialize_weather_point(point: WeatherPoint) -> dict:
         "provenance": point.provenance,
         "href": weather_point_canonical_href(point),
         "canonical_href": weather_point_canonical_href(point),
-        "tile_name": point.tile_name or point.short_label or point.name,
-        "category": point.category,
+        "tile_name": public_point_name(point.tile_name or point.short_label or point.name),
+        "category": public_category_label(point.category),
         "category_key": point.category_key,
         "region": point.region,
         "image": point.image,
@@ -1211,7 +1217,7 @@ def point_discovery_payload(point: WeatherPoint) -> dict:
             serialize_similar_destination(candidate)
             for candidate in related_public_similar_destinations(point)
         ]
-    short_name = point.tile_name or point.short_label or point.page_name or point.name
+    short_name = public_point_display_name(point)
     return {
         "related_routes": routes,
         "related_routes_title": f"مسیرهای متصل به {short_name}",

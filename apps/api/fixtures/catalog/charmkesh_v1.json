@@ -3,7 +3,7 @@
   "weather_points": {
     "bivarzin-village": {
       "name": "روستای بیورزن",
-      "page_name": "آب‌وهوای روستای بیورزن لوشان",
+      "page_name": "روستای بیورزن لوشان",
       "short_label": "بیورزن",
       "place_type": "village",
       "aliases": [
@@ -63,12 +63,12 @@
       "elevation_source": "Waypoint کلبه و چشمه در ترک اصلی و گزارش‌های مستقل صعود؛ Open-Meteo GLO-90 DEM در این نقطه 1859 متر است.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر چرمکش",
+      "category": "",
       "region": "چرمکش · لوشان · گیلان"
     },
     "charmkesh": {
       "name": "قلهٔ چرمکش",
-      "page_name": "آب‌وهوای قلهٔ چرمکش لوشان",
+      "page_name": "قلهٔ چرمکش لوشان",
       "short_label": "چرمکش",
       "place_type": "summit",
       "aliases": [

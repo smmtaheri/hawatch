@@ -2,6 +2,7 @@ from datetime import timedelta
 from hashlib import sha256
 import json
 import logging
+import re
 import time
 import zlib
 from django.core.cache import cache
@@ -14,17 +15,73 @@ from rest_framework.permissions import AllowAny
 from rest_framework.exceptions import NotFound
 from hawatch.common.time import now_tehran, localize_dt
 from hawatch.modules.forecasts.models import LastGoodWeekForecast
+from hawatch.modules.catalog.identity import (
+    public_category_label,
+    public_point_name,
+    public_route_label,
+)
 from .week_bundles import build_week, has_usable_week_data
 from .week_cache import revision
 from .week_interest import payload_ttl, touch_page
 
-WEEK_CACHE_SCHEMA = "week-12"
+WEEK_CACHE_SCHEMA = "week-13"
 LAST_GOOD_CACHE_SECONDS = 30 * 24 * 60 * 60
+_INTERNAL_PUBLIC_COPY_RE = re.compile(
+    r"عارضه|نقطه|نقاط|مبدأ|مبدا|مقصد|\b(?:landmark|waypoint|trailhead)\b",
+    re.IGNORECASE,
+)
 log = logging.getLogger(__name__)
 
 
 def _last_good_key(kind, slug):
     return f"week-last-good:v1:{kind}:{slug}"
+
+
+def _sanitize_last_good_copy(payload):
+    """Strip old catalog labels from durable bundles created before this release."""
+
+    def visit(value):
+        if isinstance(value, dict):
+            for key, item in list(value.items()):
+                if key == "identity_summary":
+                    value[key] = ""
+                elif key in {"category", "short_category"} and isinstance(item, str):
+                    value[key] = public_category_label(item)
+                elif key in {"name", "page_name", "short_label", "tile_name", "image_alt"} and isinstance(item, str):
+                    value[key] = public_point_name(item)
+                elif key in {"title", "trail_label", "origin", "target", "target_label"} and isinstance(item, str):
+                    value[key] = public_route_label(item)
+                elif key in {"seo_title", "seo_description", "seo_subtitle", "seo_h1", "seo_content", "subtitle", "description", "summary"} and isinstance(item, str):
+                    if _INTERNAL_PUBLIC_COPY_RE.search(item):
+                        value[key] = ""
+                if isinstance(value.get(key), (dict, list)):
+                    visit(value[key])
+        elif isinstance(value, list):
+            for item in value:
+                visit(item)
+
+    visit(payload)
+    subject = payload.get("subject") if isinstance(payload, dict) else None
+    if isinstance(subject, dict) and payload.get("kind") == "point":
+        name = subject.get("page_name") or subject.get("name") or ""
+        subject["seo_title"] = subject.get("seo_title") or f"آب‌وهوای {name}؛ دما، باد و بارش | هواچ"
+        subject["seo_description"] = subject.get("seo_description") or f"پیش‌بینی آب‌وهوای {name}؛ دما، باد، تندباد، بارش، برف و وضعیت ساعتی."
+    elif isinstance(subject, dict) and payload.get("kind") == "route":
+        title = subject.get("title") or ""
+        origin = subject.get("origin") or ""
+        target = subject.get("target_label") or ""
+        subject["seo_title"] = subject.get("seo_title") or f"آب‌وهوای مسیر {title} | هواچ"
+        subject["seo_description"] = subject.get("seo_description") or f"پیش‌بینی آب‌وهوای مسیر {title} از {origin} تا {target}؛ وضعیت ساعتی در طول مسیر."
+        subject["subtitle"] = f"پیش‌بینی آب‌وهوای مسیر {title} از {origin} تا {target}"
+    catalog_identity = {
+        key: payload.get(key)
+        for key in ("subject", "related_routes", "related_destinations", "points", "offsets", "timing_pending")
+        if key in payload
+    }
+    payload["catalog_signature"] = sha256(
+        json.dumps(catalog_identity, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
+    return payload
 
 
 def _decode_last_good(stored, *, expected_catalog_signature=None):
@@ -35,11 +92,13 @@ def _decode_last_good(stored, *, expected_catalog_signature=None):
         digest = sha256(body).hexdigest()
         if stored[1] != digest:
             return None
-        payload = json.loads(body)
+        payload = _sanitize_last_good_copy(json.loads(body))
         if payload.get("schema_version") != "week-2" or not has_usable_week_data(payload):
             return None
         if expected_catalog_signature and payload.get("catalog_signature") != expected_catalog_signature:
             return None
+        body = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).encode()
+        digest = sha256(body).hexdigest()
         return body, f'"{digest}"'
     except (TypeError, ValueError, zlib.error, json.JSONDecodeError):
         return None
@@ -65,7 +124,11 @@ def _load_last_good(kind, slug, *, expected_catalog_signature=None):
     decoded = _decode_last_good((row.payload, row.payload_sha256), expected_catalog_signature=expected_catalog_signature)
     if decoded:
         try:
-            cache.set(key, (zlib.compress(decoded[0], level=3), row.payload_sha256), LAST_GOOD_CACHE_SECONDS)
+            cache.set(
+                key,
+                (zlib.compress(decoded[0], level=3), sha256(decoded[0]).hexdigest()),
+                LAST_GOOD_CACHE_SECONDS,
+            )
         except Exception:
             pass
     return decoded

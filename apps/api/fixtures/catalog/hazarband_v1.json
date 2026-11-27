@@ -34,8 +34,8 @@
       }
     },
     "hazarband-hasanakdar-trailhead": {
-      "name": "روستای حسنکدر؛ مبدأ مسیر هزاربند",
-      "page_name": "روستای حسنکدر؛ مبدأ صعود هزاربند",
+      "name": "روستای حسنکدر",
+      "page_name": "روستای حسنکدر",
       "short_label": "حسنکدر",
       "place_type": "village",
       "category_key": "village",
@@ -65,7 +65,7 @@
       "short_label": "کارگاه آزادراه",
       "place_type": "landmark",
       "category_key": "landmark",
-      "category": "نقاط مسیر هزاربند",
+      "category": "",
       "region": "حسنکدر · جادهٔ چالوس · البرز",
       "aliases": [],
       "identity_summary": "نقطهٔ عبور مسیر پیادهٔ حسنکدر به یال اصلی که در گزارش مستقل مسیر به‌عنوان کارگاه آزادراه تهران–شمال توصیف شده است؛ waypoint متناظر در GPX حدود ۱۲ متر از خط مسیر فاصله دارد.",

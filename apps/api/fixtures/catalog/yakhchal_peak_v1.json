@@ -3,9 +3,9 @@
   "primary_point": "yakhchal-peak",
   "weather_points": {
     "yakhchal-moradbeig-trailhead": {
-      "name": "پای‌کار پیادهٔ قلهٔ یخچال از درهٔ مرادبیگ",
-      "page_name": "مبدأ پیاده‌روی قلهٔ یخچال همدان",
-      "short_label": "پای‌کار یخچال",
+      "name": "پای‌کار درهٔ مرادبیگ",
+      "page_name": "پای‌کار درهٔ مرادبیگ",
+      "short_label": "درهٔ مرادبیگ",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["مبدأ مسیر مرادبیگ به یخچال", "پای‌کار درهٔ مرادبیگ"],
@@ -53,7 +53,7 @@
     },
     "yakhchal-peak": {
       "name": "قلهٔ یخچال همدان",
-      "page_name": "آب‌وهوای قلهٔ یخچال همدان",
+      "page_name": "قلهٔ یخچال همدان",
       "short_label": "قلهٔ یخچال",
       "place_type": "summit",
       "category_key": "mountain",

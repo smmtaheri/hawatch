@@ -12,13 +12,17 @@ from hawatch.common.time import to_fa_digits
 from hawatch.integrations.weather.ingest import latest_snapshot_metadata, snapshot_freshness
 from hawatch.modules.forecasts.attribution import attribution_payload, source_label
 from hawatch.modules.analytics.models import PageViewEvent
-from hawatch.modules.catalog.identity import category_key_for_point
+from hawatch.modules.catalog.identity import (
+    category_key_for_point,
+    public_category_label,
+    public_point_name,
+)
 from hawatch.modules.catalog.runtime import ordered_publicly_visible_destinations
 from hawatch.modules.forecasts.models import WeatherPoint
 from hawatch.modules.routes.models import Route
 
 
-HOME_CATALOG_CACHE_KEY = "hawatch:home-catalog:v2"
+HOME_CATALOG_CACHE_KEY = "hawatch:home-catalog:v3"
 HOME_CATALOG_CACHE_SECONDS = 300
 HOME_POPULAR_DESTINATION_COUNT = 4
 
@@ -88,14 +92,14 @@ def home_catalog_data() -> dict:
     for point in destinations[:HOME_POPULAR_DESTINATION_COUNT]:
         elevation = point["elevation_m"]
         location = point["location"]
-        name = point["page_name"] or point["name"]
+        name = public_point_name(point["page_name"] or point["name"])
         popular_points.append(
             {
                 "slug": point["slug"],
-                "tile_name": point["tile_name"] or point["short_label"] or point["name"],
+                "tile_name": public_point_name(point["tile_name"] or point["short_label"] or point["name"]),
                 "name": name,
-                "short_category": point["short_category"],
-                "category": point["category"],
+                "short_category": public_category_label(point["short_category"]),
+                "category": public_category_label(point["category"]),
                 "category_key": category_key_for_point(point["category_key"], point["place_type"]),
                 "place_type": point["place_type"],
                 "region": point["region"],

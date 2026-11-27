@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-chin-kalagh-catalog-v2",
   "weather_points": {
     "chin-kalagh-fatehan-trailhead": {
-      "name": "مبدأ شهرک بام تهران؛ فاتحان",
-      "page_name": "مبدأ شهرک بام تهران؛ مسیر چین‌کلاغ",
-      "short_label": "مبدأ بام تهران",
+      "name": "شهرک بام تهران",
+      "page_name": "شهرک بام تهران",
+      "short_label": "بام تهران",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["پای‌کار فاتحان", "انتهای خیابان فاتحان", "مبدأ شهرک بام تهران", "Fatehan trailhead"],
@@ -50,7 +50,7 @@
     },
     "chin-kalagh-darakeh-trailhead": {
       "name": "درکه",
-      "page_name": "درکه؛ مبدأ مسیرهای شمال تهران",
+      "page_name": "درکه",
       "short_label": "درکه",
       "place_type": "neighborhood",
       "category_key": "neighborhood",
@@ -117,10 +117,10 @@
   "routes": {
     "fatehan_to_chin_kalagh": {
       "slug": "chin-kalagh-fatehan",
-      "title": "مبدأ شهرک بام تهران تا قلهٔ چین‌کلاغ",
+      "title": "شهرک بام تهران تا قلهٔ چین‌کلاغ",
       "subtitle": "مسیر کوتاه بام تهران از چشمهٔ بیدستان و یال چین‌کلاغ تا قله",
       "trail_label": "مسیر بام تهران–چین‌کلاغ",
-      "origin": "مبدأ شهرک بام تهران",
+      "origin": "شهرک بام تهران",
       "target_label": "قلهٔ چین‌کلاغ",
       "region": "البرز مرکزی · تهران",
       "featured": true,
@@ -163,7 +163,7 @@
       "title": "درکه تا قلهٔ چین‌کلاغ از جنگل کارا",
       "subtitle": "مسیر درکه، دوراهی کارا و جنگل کارا تا یال و قلهٔ چین‌کلاغ",
       "trail_label": "مسیر درکه–جنگل کارا–چین‌کلاغ",
-      "origin": "مبدأ درکه",
+      "origin": "درکه",
       "target_label": "قلهٔ چین‌کلاغ",
       "region": "البرز مرکزی · تهران",
       "featured": false,
@@ -199,7 +199,7 @@
     "tile_name": "چین‌کلاغ",
     "name": "قلهٔ چین‌کلاغ",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · تهران",
     "elevation_m": 2801,

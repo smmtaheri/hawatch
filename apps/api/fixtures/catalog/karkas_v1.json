@@ -27,7 +27,7 @@
     },
     "karkas-kesheh-village": {
       "name": "روستای کشه",
-      "page_name": "روستای کشه؛ مبدأ جنوبی کرکس",
+      "page_name": "روستای کشه",
       "short_label": "روستای کشه",
       "place_type": "village",
       "aliases": ["کشه", "روستا کشه", "Kesheh", "Kesheh village"],
@@ -96,7 +96,7 @@
     },
     "karkas-tameh-village": {
       "name": "روستای طامه",
-      "page_name": "روستای طامه؛ مبدأ شرقی کرکس",
+      "page_name": "روستای طامه",
       "short_label": "روستای طامه",
       "place_type": "village",
       "aliases": ["طامه", "روستا طامه", "Tameh", "Tammeh village"],
@@ -176,7 +176,7 @@
     },
     "karkas-bidhand-village": {
       "name": "روستای بیدهند",
-      "page_name": "روستای بیدهند؛ مبدأ شمال‌غربی کرکس",
+      "page_name": "روستای بیدهند",
       "short_label": "روستای بیدهند",
       "place_type": "village",
       "aliases": ["بیدهند", "بیدهند نطنز", "Bidhand", "Bid Hend village"],
@@ -350,7 +350,7 @@
     "tile_name": "کرکس",
     "name": "قلهٔ کرکس",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی نطنز",
+    "category": "",
     "category_key": "mountain",
     "region": "نطنز · استان اصفهان",
     "elevation_m": 3895,

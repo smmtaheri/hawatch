@@ -15,7 +15,7 @@ function SimilarDestinationCard({ destination }: { destination: SimilarDestinati
       <span className="route-copy similar-destination-copy">
         <h3>{destination.name}</h3>
         <small className="route-details">
-          <span className="route-detail">{meta || "مقصد"}</span>
+          {meta ? <span className="route-detail">{meta}</span> : null}
           <span className="route-detail">{destination.elevation_label}</span>
         </small>
       </span>

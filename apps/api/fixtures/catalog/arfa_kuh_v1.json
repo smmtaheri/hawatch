@@ -34,7 +34,7 @@
     },
     "arfa-deh": {
       "name": "روستای ارفع‌ده سوادکوه",
-      "page_name": "روستای ارفع‌ده، مبدأ مسیر ارفع‌کوه",
+      "page_name": "روستای ارفع‌ده",
       "short_label": "ارفع‌ده",
       "place_type": "village",
       "aliases": ["ارفع ده", "ارفه ده", "روستای ارفع‌ده", "Arfa Deh", "Arfeh Deh"],
@@ -196,7 +196,7 @@
     "tile_name": "ارفع‌کوه",
     "name": "قلهٔ ارفع‌کوه",
     "short_category": "قله",
-    "category": "قله و مسیرهای جنگلی سوادکوه",
+    "category": "",
     "category_key": "mountain",
     "region": "سوادکوه · مازندران",
     "elevation_m": 2730,

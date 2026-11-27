@@ -3,8 +3,8 @@
   "primary_point": "kalleh-sar-shah-zeyd",
   "weather_points": {
     "shahzeyd-village": {
-      "name": "روستای شاه‌زید، مبدأ قلهٔ کله‌سر",
-      "page_name": "روستای شاه‌زید آمل، مبدأ مسیر کله‌سر",
+      "name": "روستای شاه‌زید",
+      "page_name": "روستای شاه‌زید",
       "short_label": "شاه‌زید",
       "place_type": "village",
       "category_key": "village",
@@ -39,7 +39,7 @@
       "short_label": "تلار گوسفندسرا",
       "place_type": "landmark",
       "category_key": "landmark",
-      "category": "مسیر کله‌سر شاه‌زید",
+      "category": "",
       "region": "چلاو · آمل · مازندران",
       "aliases": [
         "گوسفندسرا کله‌سر",

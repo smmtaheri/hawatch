@@ -11,6 +11,7 @@ import json
 from django.conf import settings
 from hawatch.common.time import now_tehran, localize_dt, day_payload, paced_route_cumulative_minutes, SPEED_TIME_FACTORS
 from hawatch.modules.forecasts.models import ForecastRecord
+from hawatch.modules.catalog.identity import public_point_display_name, public_point_name
 from hawatch.modules.forecasts.attribution import attribution_for_rows
 from hawatch.modules.routes.models import Route
 from hawatch.modules.routes.timing import route_mean_elevation_m
@@ -179,7 +180,7 @@ def build_week(kind, slug, today):
                 if p.segment_distance_m is None: valid_distance = False
                 else: distance += p.segment_distance_m
             distances.append(round(distance/1000,2) if valid_distance else None)
-        base.update(subject=serialize_route(route), related_routes=[serialize_route_summary(r) for r in Route.objects.filter(points__weather_point=points[-1].weather_point, is_active=True).distinct().order_by("sort_order", "slug")] if points else [], points=[{"slug": p.weather_point.slug if p.weather_point_id else None, "name": p.name, "weather_point_id": p.weather_point_id, "distance_km": distances[i]} for i,p in enumerate(points)], offsets=offsets, record_fields=ROUTE_RECORD_FIELDS, records=compact_records, plans=plans, equipment=equipment, timing_pending=not timed)
+        base.update(subject=serialize_route(route), related_routes=[serialize_route_summary(r) for r in Route.objects.filter(points__weather_point=points[-1].weather_point, is_active=True).distinct().order_by("sort_order", "slug")] if points else [], points=[{"slug": p.weather_point.slug if p.weather_point_id else None, "name": public_point_display_name(p.weather_point) if p.weather_point_id else public_point_name(p.name), "weather_point_id": p.weather_point_id, "distance_km": distances[i]} for i,p in enumerate(points)], offsets=offsets, record_fields=ROUTE_RECORD_FIELDS, records=compact_records, plans=plans, equipment=equipment, timing_pending=not timed)
     freshness_rows = [r for r in rows if r.forecast_at >= start] if kind == "point" else rows
     attribution = attribution_for_rows(freshness_rows)
     base["attribution"] = attribution

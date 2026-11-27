@@ -3,7 +3,7 @@
   "weather_points": {
     "kandolus-village": {
       "name": "روستای کندلوس",
-      "page_name": "آب‌وهوای روستای کندلوس نوشهر",
+      "page_name": "روستای کندلوس نوشهر",
       "short_label": "روستای کندلوس",
       "place_type": "village",
       "category_key": "village",
@@ -38,7 +38,7 @@
     },
     "kojur-forest": {
       "name": "جنگل کجور",
-      "page_name": "آب‌وهوای جنگل کجور نوشهر",
+      "page_name": "جنگل کجور نوشهر",
       "short_label": "جنگل کجور",
       "place_type": "forest",
       "category_key": "forest",
@@ -71,7 +71,7 @@
     },
     "kojur-coal-mine": {
       "name": "معدن زغال‌سنگ کجور",
-      "page_name": "معدن زغال‌سنگ کجور؛ مبدأ پیمایش سیسنگان",
+      "page_name": "معدن زغال‌سنگ کجور",
       "short_label": "معدن زغال‌سنگ کجور",
       "place_type": "landmark",
       "category_key": "landmark",
@@ -96,7 +96,7 @@
       "status": "provisional",
       "elevation_source": "Waypoint معدن در ترک Wikiloc؛ ارتفاع ۱۰۱۲ متر از DEM سرویس Open-Meteo GLO-90 در مختصات canonical.",
       "climate": "forest_fog",
-      "category": "نقاط مسیر کجور تا سیسنگان",
+      "category": "",
       "region": "کجور · نوشهر · مازندران"
     },
     "kojur-moss-waterfall": {
@@ -125,7 +125,7 @@
       "status": "provisional",
       "elevation_source": "Waypoint آبشار در ترک Wikiloc؛ ارتفاع ۸۰۴ متر از DEM سرویس Open-Meteo GLO-90 در مختصات canonical.",
       "climate": "forest_fog",
-      "category": "نقاط مسیر کجور تا سیسنگان",
+      "category": "",
       "region": "کجور · نوشهر · مازندران"
     },
     "sisangan-waterfall": {
@@ -156,12 +156,12 @@
       "status": "provisional",
       "elevation_source": "Waypoint آبشار سیسنگان در ترک Wikiloc؛ ارتفاع ۵۱۱ متر از DEM سرویس Open-Meteo GLO-90 در مختصات canonical.",
       "climate": "forest_fog",
-      "category": "نقاط مسیر کجور تا سیسنگان",
+      "category": "",
       "region": "کجور · نوشهر · مازندران"
     },
     "sisangan-forest-park": {
       "name": "پارک جنگلی سیسنگان",
-      "page_name": "آب‌وهوای پارک جنگلی سیسنگان نوشهر",
+      "page_name": "پارک جنگلی سیسنگان نوشهر",
       "short_label": "پارک جنگلی سیسنگان",
       "place_type": "forest",
       "category_key": "forest",

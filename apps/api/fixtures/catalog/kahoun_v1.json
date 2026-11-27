@@ -38,7 +38,7 @@
       "short_label": "پای‌کار کهون در نمارستاق",
       "place_type": "trailhead",
       "category_key": "landmark",
-      "category": "نقاط مسیر کوهستانی",
+      "category": "",
       "region": "البرز مرکزی · مازندران",
       "aliases": [],
       "identity_summary": "پارکینگ کوهنوردان در انتهای دسترسی خاکی نمار به دریوک؛ بیش از دو کیلومتر از مرکز روستای نمار فاصله دارد و با روستا ادغام نشده است.",
@@ -62,7 +62,7 @@
       "short_label": "چهل‌چشمهٔ نمارستاق",
       "place_type": "spring",
       "category_key": "landmark",
-      "category": "نقاط مسیر کوهستانی",
+      "category": "",
       "region": "البرز مرکزی · مازندران",
       "aliases": [
         "آسونه کر",
@@ -89,7 +89,7 @@
       "short_label": "دشت لرا",
       "place_type": "meadow",
       "category_key": "meadow",
-      "category": "نقاط مسیر کوهستانی",
+      "category": "",
       "region": "البرز مرکزی · مازندران",
       "aliases": [
         "دشت لهرا",
@@ -116,7 +116,7 @@
       "short_label": "گردنهٔ سه‌سنگ کهون",
       "place_type": "pass",
       "category_key": "landmark",
-      "category": "نقاط مسیر کوهستانی",
+      "category": "",
       "region": "البرز مرکزی · مازندران",
       "aliases": [
         "سه سنگ کهون"

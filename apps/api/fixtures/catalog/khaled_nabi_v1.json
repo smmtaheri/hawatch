@@ -19,7 +19,7 @@
   "weather_points": {
     "khaled-nabi-shrine": {
       "name": "زیارتگاه خالدنبی کلاله",
-      "page_name": "آب‌وهوای زیارتگاه خالدنبی کلاله",
+      "page_name": "زیارتگاه خالدنبی کلاله",
       "short_label": "زیارتگاه خالدنبی",
       "place_type": "landmark",
       "category_key": "landmark",
@@ -56,7 +56,7 @@
     },
     "khaled-nabi-historical-cemetery": {
       "name": "گورستان تاریخی خالدنبی",
-      "page_name": "آب‌وهوای گورستان تاریخی خالدنبی",
+      "page_name": "گورستان تاریخی خالدنبی",
       "short_label": "گورستان خالدنبی",
       "place_type": "landmark",
       "category_key": "landmark",
@@ -91,7 +91,7 @@
     },
     "hezar-darreh-turkmen-sahra": {
       "name": "هزاردرهٔ ترکمن‌صحرا",
-      "page_name": "آب‌وهوای هزاردرهٔ ترکمن‌صحرا",
+      "page_name": "هزاردرهٔ ترکمن‌صحرا",
       "short_label": "هزاردره",
       "place_type": "meadow",
       "category_key": "meadow",
@@ -128,7 +128,7 @@
     },
     "kalaleh-city": {
       "name": "شهر کلاله گلستان",
-      "page_name": "آب‌وهوای شهر کلاله گلستان",
+      "page_name": "شهر کلاله گلستان",
       "short_label": "کلاله",
       "place_type": "city",
       "category_key": "city",
@@ -163,7 +163,7 @@
     },
     "gechi-soo-pain-village": {
       "name": "روستای گچی‌سو پایین گلستان",
-      "page_name": "آب‌وهوای روستای گچی‌سو پایین گلستان",
+      "page_name": "روستای گچی‌سو پایین گلستان",
       "short_label": "گچی‌سو پایین",
       "place_type": "village",
       "category_key": "village",
@@ -193,12 +193,12 @@
       "climate": "meadow",
       "seo": {
         "title": "آب‌وهوای روستای گچی‌سو پایین؛ پیش‌بینی هوا | هواچ",
-        "description": "پیش‌بینی آب‌وهوای روستای گچی‌سو پایین کلاله و مبدأ پیمایش خالدنبی؛ دما، باد و بارش را ببینید."
+        "description": "پیش‌بینی آب‌وهوای روستای گچی‌سو پایین در کلاله؛ دما، باد و بارش را ببینید."
       }
     },
     "gechi-soo-bala-village": {
       "name": "روستای گچی‌سو بالا گلستان",
-      "page_name": "آب‌وهوای روستای گچی‌سو بالا گلستان",
+      "page_name": "روستای گچی‌سو بالا گلستان",
       "short_label": "گچی‌سو بالا",
       "place_type": "village",
       "category_key": "village",

@@ -2,8 +2,8 @@
   "catalog_version": "hawatch-sofeh-catalog-v2",
   "weather_points": {
     "sofeh-park-trailhead": {
-      "name": "پارک کوهستانی صفه؛ مبدأ مسیر",
-      "page_name": "پارک کوهستانی صفه؛ مبدأ مسیر قلهٔ صفه",
+      "name": "پارک کوهستانی صفه",
+      "page_name": "پارک کوهستانی صفه",
       "short_label": "پارک صفه",
       "place_type": "trailhead",
       "category_key": "mountain",

@@ -561,9 +561,9 @@
       "climate": "alpine"
     },
     "pole-morghy-trailhead": {
-      "name": "پل مرغی؛ مبدأ مسیر چهار قله",
-      "page_name": "پل مرغی، مبدأ مسیر چهار قلهٔ غربی",
-      "short_label": "مبدأ پل مرغی",
+      "name": "پل مرغی",
+      "page_name": "پل مرغی",
+      "short_label": "پل مرغی",
       "place_type": "trailhead",
       "aliases": [
         "پل مرغی",
@@ -585,9 +585,9 @@
       "climate": "meadow"
     },
     "changizchal-trailhead": {
-      "name": "مبدأ مسیر چنگیزچال و پروانه",
-      "page_name": "مبدأ مسیر پیاده‌روی قله‌های پروانه و چنگیزچال",
-      "short_label": "مبدأ چنگیزچال",
+      "name": "پای‌کار چنگیزچال",
+      "page_name": "پای‌کار چنگیزچال",
+      "short_label": "چنگیزچال",
       "place_type": "trailhead",
       "aliases": [
         "مبدأ چنگیزچال",
@@ -609,9 +609,9 @@
       "climate": "meadow"
     },
     "angemar-trailhead": {
-      "name": "مبدأ مسیر انگمار",
-      "page_name": "مبدأ مسیر انگمار از جبههٔ شمالی",
-      "short_label": "مبدأ انگمار",
+      "name": "پای‌کار انگمار",
+      "page_name": "پای‌کار انگمار",
+      "short_label": "انگمار",
       "place_type": "trailhead",
       "aliases": [
         "مبدأ انگمار",
@@ -633,9 +633,9 @@
       "climate": "meadow"
     },
     "blades-trailhead": {
-      "name": "مبدأ تیغه‌ها",
-      "page_name": "مبدأ پیمایش تیغه‌ها و مسیر رخش",
-      "short_label": "مبدأ تیغه‌ها",
+      "name": "پای‌کار تیغه‌های دوبرار",
+      "page_name": "پای‌کار تیغه‌های دوبرار",
+      "short_label": "تیغه‌های دوبرار",
       "place_type": "trailhead",
       "aliases": [
         "مبدأ تیغه‌های دوبرار",
@@ -658,7 +658,7 @@
     },
     "dehnar-village": {
       "name": "روستای دهنار",
-      "page_name": "آب‌وهوای روستای دهنار",
+      "page_name": "روستای دهنار",
       "short_label": "روستای دهنار",
       "place_type": "village",
       "aliases": [
@@ -682,7 +682,7 @@
     },
     "yahar-village": {
       "name": "روستای یَهَر",
-      "page_name": "آب‌وهوای روستای یَهَر",
+      "page_name": "روستای یَهَر",
       "short_label": "روستای یَهَر",
       "place_type": "village",
       "aliases": [
@@ -706,7 +706,7 @@
     },
     "kahnak-village": {
       "name": "روستای کهنک",
-      "page_name": "آب‌وهوای روستای کهنک",
+      "page_name": "روستای کهنک",
       "short_label": "روستای کهنک",
       "place_type": "village",
       "aliases": [
@@ -730,7 +730,7 @@
     },
     "momaj-village": {
       "name": "روستای مومج",
-      "page_name": "آب‌وهوای روستای مومج",
+      "page_name": "روستای مومج",
       "short_label": "روستای مومج",
       "place_type": "village",
       "aliases": [
@@ -754,7 +754,7 @@
     },
     "ziyar-village": {
       "name": "روستای زیار",
-      "page_name": "آب‌وهوای روستای زیار",
+      "page_name": "روستای زیار",
       "short_label": "روستای زیار",
       "place_type": "village",
       "aliases": [
@@ -779,7 +779,7 @@
     },
     "zarman-village": {
       "name": "روستای زرمان",
-      "page_name": "آب‌وهوای روستای زرمان",
+      "page_name": "روستای زرمان",
       "short_label": "روستای زرمان",
       "place_type": "village",
       "aliases": [
@@ -804,7 +804,7 @@
     },
     "vezna-village": {
       "name": "روستای وزنا",
-      "page_name": "آب‌وهوای روستای وزنا",
+      "page_name": "روستای وزنا",
       "short_label": "روستای وزنا",
       "place_type": "village",
       "aliases": [
@@ -829,7 +829,7 @@
     },
     "najafdar-village": {
       "name": "روستای نجفدر",
-      "page_name": "آب‌وهوای روستای نجفدر",
+      "page_name": "روستای نجفدر",
       "short_label": "روستای نجفدر",
       "place_type": "village",
       "aliases": [
@@ -854,7 +854,7 @@
     },
     "bahan-village": {
       "name": "روستای بهان",
-      "page_name": "آب‌وهوای روستای بهان",
+      "page_name": "روستای بهان",
       "short_label": "روستای بهان",
       "place_type": "village",
       "aliases": [
@@ -879,7 +879,7 @@
     },
     "asur-village": {
       "name": "روستای آسور",
-      "page_name": "آب‌وهوای روستای آسور",
+      "page_name": "روستای آسور",
       "short_label": "روستای آسور",
       "place_type": "village",
       "aliases": [
@@ -905,7 +905,7 @@
     },
     "andarieh-village": {
       "name": "روستای اندریه",
-      "page_name": "آب‌وهوای روستای اندریه",
+      "page_name": "روستای اندریه",
       "short_label": "روستای اندریه",
       "place_type": "village",
       "aliases": [
@@ -931,7 +931,7 @@
     },
     "vashtan-village": {
       "name": "روستای وشتان",
-      "page_name": "آب‌وهوای روستای وشتان",
+      "page_name": "روستای وشتان",
       "short_label": "روستای وشتان",
       "place_type": "village",
       "aliases": [
@@ -957,7 +957,7 @@
     },
     "li-posht-village": {
       "name": "روستای لی‌پشت",
-      "page_name": "آب‌وهوای روستای لی‌پشت",
+      "page_name": "روستای لی‌پشت",
       "short_label": "روستای لی‌پشت",
       "place_type": "village",
       "aliases": [
@@ -983,7 +983,7 @@
     },
     "hoir-village": {
       "name": "روستای هویر",
-      "page_name": "آب‌وهوای روستای هویر",
+      "page_name": "روستای هویر",
       "short_label": "روستای هویر",
       "place_type": "village",
       "aliases": [
@@ -1254,10 +1254,10 @@
     },
     "changiz": {
       "slug": "changizchal-parvaneh",
-      "title": "مبدأ چنگیزچال تا قلهٔ چنگیزچال ۳",
+      "title": "چنگیزچال تا قلهٔ چنگیزچال ۳",
       "subtitle": "مسیر قلهٔ پروانه و قله‌های چنگیزچال ۱، ۲ و ۳ در امتداد خط‌الرأس",
       "trail_label": "مسیر پروانه و چنگیزچال",
-      "origin": "مبدأ چنگیزچال",
+      "origin": "چنگیزچال",
       "target_label": "قلهٔ چنگیزچال ۳",
       "region": "البرز شرقی · دماوند",
       "featured": false,
@@ -1304,7 +1304,7 @@
       "title": "انگمار تا سوزچال از خط‌الرأس دوبرار",
       "subtitle": "مسیر انگمار، دوبرار غربی و شرقی و سوزچال در خط‌الرأس دوبرار",
       "trail_label": "مسیر انگمار–دوبرار–سوزچال",
-      "origin": "مبدأ انگمار",
+      "origin": "انگمار",
       "target_label": "قلهٔ سوزچال",
       "region": "البرز شرقی · دماوند",
       "featured": false,
@@ -1391,10 +1391,10 @@
     },
     "blades": {
       "slug": "blades-rakhsh-to-shahvars",
-      "title": "مبدأ تیغه‌ها تا شاه‌ورس شرقی",
+      "title": "تیغه‌های دوبرار تا شاه‌ورس شرقی",
       "subtitle": "پیمایش تیغه‌ها از رخش یک و دو و کمرپشت تا شاه‌ورس شرقی",
       "trail_label": "مسیر تیغه‌ها",
-      "origin": "مبدأ تیغه‌ها",
+      "origin": "تیغه‌های دوبرار",
       "target_label": "قلهٔ شاه‌ورس شرقی",
       "region": "البرز شرقی · دماوند",
       "featured": false,

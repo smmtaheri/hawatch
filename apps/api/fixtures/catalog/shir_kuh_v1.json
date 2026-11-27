@@ -27,7 +27,7 @@
     },
     "shir-kuh-deh-bala": {
       "name": "روستای ده‌بالا تفت",
-      "page_name": "روستای ده‌بالا؛ مبدأ مسیر شیرکوه",
+      "page_name": "روستای ده‌بالا",
       "short_label": "روستای ده‌بالا",
       "place_type": "village",
       "aliases": ["ده بالا", "ده‌بالا", "روستا ده بالا", "Deh Bala Shirkuh"],
@@ -152,7 +152,7 @@
     "tile_name": "شیرکوه",
     "name": "قلهٔ شیرکوه",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "شیرکوه · استان یزد",
     "elevation_m": 4075,

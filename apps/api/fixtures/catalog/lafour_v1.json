@@ -3,7 +3,7 @@
   "weather_points": {
     "lafour-dam": {
       "name": "سد لفور",
-      "page_name": "آب‌وهوای سد لفور",
+      "page_name": "سد لفور",
       "short_label": "سد لفور",
       "place_type": "landmark",
       "aliases": ["سد البرز", "سد لفور", "سد پاشاکلا", "Lafour Dam", "Alborz Dam"],
@@ -33,7 +33,7 @@
     },
     "lafour-forest": {
       "name": "جنگل لفور",
-      "page_name": "آب‌وهوای لفور؛ جنگل لفور",
+      "page_name": "لفور؛ جنگل لفور",
       "short_label": "جنگل لفور",
       "place_type": "forest",
       "aliases": ["لفور", "جنگل‌های لفور", "آب و هوای لفور", "Lafur", "Lafour Forest"],
@@ -64,7 +64,7 @@
     },
     "lafour-naftchal-village": {
       "name": "روستای نفت‌چال لفور",
-      "page_name": "آب‌وهوای روستای نفت‌چال لفور",
+      "page_name": "روستای نفت‌چال لفور",
       "short_label": "نفت‌چال لفور",
       "place_type": "village",
       "aliases": ["نفت چال", "نفت‌چال", "روستای نفت چال", "Naft Chal"],
@@ -90,7 +90,7 @@
     },
     "lafour-dehkalan-village": {
       "name": "روستای دهکلان لفور",
-      "page_name": "آب‌وهوای روستای دهکلان لفور",
+      "page_name": "روستای دهکلان لفور",
       "short_label": "دهکلان لفور",
       "place_type": "village",
       "aliases": ["ده‌کلان", "ده کلان", "روستای دهکلان", "Deh Kalan"],
@@ -116,7 +116,7 @@
     },
     "lafour-burkhani-village": {
       "name": "روستای بورخانی لفور",
-      "page_name": "آب‌وهوای روستای بورخانی لفور",
+      "page_name": "روستای بورخانی لفور",
       "short_label": "بورخانی لفور",
       "place_type": "village",
       "aliases": ["بورخانی", "روستای بورخانی", "Bur Khani"],
@@ -142,7 +142,7 @@
     },
     "lafour-galeshkola-village": {
       "name": "روستای گالش‌کلا لفور",
-      "page_name": "آب‌وهوای روستای گالش‌کلا لفور",
+      "page_name": "روستای گالش‌کلا لفور",
       "short_label": "گالش‌کلا لفور",
       "place_type": "village",
       "aliases": ["گالش کلا", "گالش‌کلا", "روستای گالش کلا", "Galesh Kola"],

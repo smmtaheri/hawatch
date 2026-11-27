@@ -29,7 +29,7 @@
     },
     "rudafshan-cave": {
       "name": "غار رودافشان",
-      "page_name": "آب‌وهوای غار رودافشان فیروزکوه",
+      "page_name": "غار رودافشان فیروزکوه",
       "short_label": "غار رودافشان",
       "place_type": "landmark",
       "aliases": ["غار رود افشان", "غار رودافشان", "Rudafshan Cave"],
@@ -77,7 +77,7 @@
     },
     "tange-vashi": {
       "name": "تنگه واشی",
-      "page_name": "آب‌وهوای تنگه واشی و آبشار ساواشی",
+      "page_name": "تنگه واشی و آبشار ساواشی",
       "short_label": "تنگه واشی",
       "place_type": "waterfall",
       "aliases": ["تنگه ساواشی", "آبشار ساواشی", "تنگه واشی فیروزکوه", "Tangeh Vashi"],
@@ -125,7 +125,7 @@
     },
     "bornik-cave": {
       "name": "غار بورنیک",
-      "page_name": "آب‌وهوای غار بورنیک فیروزکوه",
+      "page_name": "غار بورنیک فیروزکوه",
       "short_label": "غار بورنیک",
       "place_type": "landmark",
       "aliases": ["غار بورنیک هرانده", "Bournik Cave", "Bornik Cave"],
@@ -169,7 +169,7 @@
     },
     "namrud-dam": {
       "name": "سد نمرود",
-      "page_name": "آب‌وهوای سد نمرود فیروزکوه",
+      "page_name": "سد نمرود فیروزکوه",
       "short_label": "سد نمرود",
       "place_type": "lake",
       "aliases": ["سد نمرود", "دریاچه سد نمرود", "Namarud Dam"],
@@ -217,7 +217,7 @@
     },
     "firuzkuh-city": {
       "name": "شهر فیروزکوه",
-      "page_name": "آب‌وهوای شهر فیروزکوه",
+      "page_name": "شهر فیروزکوه",
       "short_label": "فیروزکوه",
       "place_type": "city",
       "aliases": ["فیروزکوه", "شهر فیروزکوه", "Firuzkuh", "Firoozkooh"],
@@ -243,7 +243,7 @@
     },
     "absard-city": {
       "name": "شهر آبسرد",
-      "page_name": "آب‌وهوای شهر آبسرد دماوند",
+      "page_name": "شهر آبسرد دماوند",
       "short_label": "آبسرد",
       "place_type": "city",
       "aliases": ["آبسرد", "شهر آبسرد", "Absard"],
@@ -265,7 +265,7 @@
     },
     "rudehen-city": {
       "name": "شهر رودهن",
-      "page_name": "آب‌وهوای شهر رودهن دماوند",
+      "page_name": "شهر رودهن دماوند",
       "short_label": "رودهن",
       "place_type": "city",
       "aliases": ["رودهن", "شهر رودهن", "Rudehen"],
@@ -309,7 +309,7 @@
     },
     "ahanak-twin-lakes": {
       "name": "دریاچه‌های دوقلوی آهانک",
-      "page_name": "آب‌وهوای دریاچه‌های دوقلوی آهانک",
+      "page_name": "دریاچه‌های دوقلوی آهانک",
       "short_label": "دریاچه آهانک",
       "place_type": "lake",
       "aliases": ["دریاچه آهانک", "دریاچه‌های دوقلو آهانک", "Ahanak Twin Lakes"],
@@ -353,7 +353,7 @@
     },
     "khomedeh-mineral-spring": {
       "name": "چشمهٔ آب معدنی خمده",
-      "page_name": "آب‌وهوای چشمهٔ آب معدنی خمده",
+      "page_name": "چشمهٔ آب معدنی خمده",
       "short_label": "چشمه خمده",
       "place_type": "spring",
       "aliases": ["چشمه آب معدنی خمده", "چشمه خمده", "Khomedeh Mineral Spring"],
@@ -397,7 +397,7 @@
     },
     "lazur-lake": {
       "name": "دریاچهٔ سیاهرود لزور",
-      "page_name": "آب‌وهوای دریاچهٔ سیاهرود لزور",
+      "page_name": "دریاچهٔ سیاهرود لزور",
       "short_label": "دریاچه لزور",
       "place_type": "lake",
       "aliases": ["دریاچه لزور", "دریاچه سیاهرود", "دره ساواشی لزور", "Lazur Lake"],
@@ -441,7 +441,7 @@
     },
     "veresk-bridge": {
       "name": "پل ورسک",
-      "page_name": "آب‌وهوای پل ورسک سوادکوه",
+      "page_name": "پل ورسک سوادکوه",
       "short_label": "پل ورسک",
       "place_type": "landmark",
       "aliases": ["پل تاریخی ورسک", "Veresk Bridge"],
@@ -463,7 +463,7 @@
     },
     "veresk-waterfall": {
       "name": "آبشار ورسک",
-      "page_name": "آب‌وهوای آبشار ورسک سوادکوه",
+      "page_name": "آبشار ورسک سوادکوه",
       "short_label": "آبشار ورسک",
       "place_type": "waterfall",
       "aliases": ["آبشار ورسک", "Veresk Waterfall"],
@@ -507,7 +507,7 @@
     },
     "gaduk-pass": {
       "name": "گردنهٔ گدوک",
-      "page_name": "آب‌وهوای گردنهٔ گدوک فیروزکوه",
+      "page_name": "گردنهٔ گدوک فیروزکوه",
       "short_label": "گردنه گدوک",
       "place_type": "pass",
       "aliases": ["گدوک", "گردنه گدوک", "Gaduk Pass"],

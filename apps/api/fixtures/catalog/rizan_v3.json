@@ -110,7 +110,7 @@
       "climate": "alpine",
       "tile_name": "پرسون",
       "short_category": "قله",
-      "category": "قله و مسیرهای کوهستانی",
+      "category": "",
       "region": "البرز مرکزی · دشت هویج و خط‌الرأس لواسانات",
       "image": "/images/home-scene.png",
       "image_alt": "نمای کوهستانی قلهٔ پرسون"
@@ -174,7 +174,7 @@
     "afjeh-hoyej-rizan": {
       "slug": "afjeh-hoyej-rizan",
       "title": "افجه و دشت هویج تا قلهٔ ریزان",
-      "subtitle": "از مبدأ افجه و دشت هویج تا یال جنوبی و قلهٔ ریزان",
+      "subtitle": "از افجه و دشت هویج تا یال جنوبی و قلهٔ ریزان",
       "trail_label": "مسیر افجه–دشت هویج–ریزان",
       "origin": "روستای افجه",
       "target_label": "قلهٔ ریزان",
@@ -370,7 +370,7 @@
     "afjeh-hoyej-person": {
       "slug": "afjeh-hoyej-person",
       "title": "افجه و دشت هویج تا قلهٔ پرسون",
-      "subtitle": "از مبدأ افجه و دشت هویج، با عبور از اندار تا قلهٔ پرسون",
+      "subtitle": "از افجه و دشت هویج، با عبور از اندار تا قلهٔ پرسون",
       "trail_label": "مسیر افجه–دشت هویج–اندر–پرسون",
       "origin": "روستای افجه",
       "target_label": "قلهٔ پرسون",
@@ -561,7 +561,7 @@
     "tile_name": "ریزان",
     "name": "قلهٔ ریزان",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · لواسانات و دشت هویج",
     "elevation_m": 3577,

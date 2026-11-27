@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-kino-catalog-v1",
   "weather_points": {
     "kino-telecom-tower-trailhead": {
-      "name": "دکل مخابراتی کینو؛ مبدأ صعود",
-      "page_name": "دکل مخابراتی کینو؛ مبدأ مسیر قله",
-      "short_label": "مبدأ دکل کینو",
+      "name": "دکل مخابراتی کینو",
+      "page_name": "دکل مخابراتی کینو",
+      "short_label": "دکل کینو",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["دکل کینو", "پای‌کار کینو", "مبدأ قله کینو", "Kino telecom tower trailhead"],
@@ -102,7 +102,7 @@
     "tile_name": "کینو",
     "name": "قلهٔ کینو",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "کینو · خوزستان",
     "elevation_m": 3725,

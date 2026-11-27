@@ -9,7 +9,7 @@
   "weather_points": {
     "damavand-city": {
       "name": "شهر دماوند",
-      "page_name": "آب‌وهوای شهر دماوند",
+      "page_name": "شهر دماوند",
       "short_label": "شهر دماوند",
       "place_type": "city",
       "aliases": ["دماوند", "شهرستان دماوند", "Damavand city"],
@@ -31,7 +31,7 @@
     },
     "abali-city": {
       "name": "شهر آبعلی",
-      "page_name": "آب‌وهوای شهر آبعلی",
+      "page_name": "شهر آبعلی",
       "short_label": "آبعلی",
       "place_type": "city",
       "aliases": ["شهر آبعلی", "Abali city"],
@@ -53,7 +53,7 @@
     },
     "rineh": {
       "name": "شهر رینه",
-      "page_name": "آب‌وهوای شهر رینه لاریجان",
+      "page_name": "شهر رینه لاریجان",
       "short_label": "رینه",
       "place_type": "city",
       "aliases": ["رینه", "رینه لاریجان", "Rineh"],
@@ -75,7 +75,7 @@
     },
     "abgarm-larijan": {
       "name": "آبگرم لاریجان",
-      "page_name": "آب‌وهوای آبگرم لاریجان",
+      "page_name": "آبگرم لاریجان",
       "short_label": "آبگرم لاریجان",
       "place_type": "spring",
       "aliases": ["آب گرم لاریجان", "آبگرم رینه", "Larijan hot spring"],
@@ -97,7 +97,7 @@
     },
     "gazanak": {
       "name": "شهر گزنک",
-      "page_name": "آب‌وهوای شهر گزنک لاریجان",
+      "page_name": "شهر گزنک لاریجان",
       "short_label": "گزنک",
       "place_type": "city",
       "aliases": ["گزنک", "گزنگ", "Gazanak", "Gazanak Larijan"],
@@ -119,7 +119,7 @@
     },
     "ab-ask-village": {
       "name": "روستای آب‌اسک",
-      "page_name": "آب‌وهوای روستای آب‌اسک هراز",
+      "page_name": "روستای آب‌اسک هراز",
       "short_label": "آب‌اسک",
       "place_type": "village",
       "aliases": ["آب اسک", "آب‌اسک", "Ab Ask", "Abask"],
@@ -141,7 +141,7 @@
     },
     "baijan-village": {
       "name": "روستای بائیجان",
-      "page_name": "آب‌وهوای روستای بائیجان هراز",
+      "page_name": "روستای بائیجان هراز",
       "short_label": "بائیجان",
       "place_type": "village",
       "aliases": ["بایجان", "بائیجان", "روستا بایجان", "Baijan"],
@@ -163,7 +163,7 @@
     },
     "lar-dam": {
       "name": "سد لار",
-      "page_name": "آب‌وهوای سد لار",
+      "page_name": "سد لار",
       "short_label": "سد لار",
       "place_type": "lake",
       "aliases": ["دریاچه سد لار", "سد لار دماوند", "Lar Dam"],
@@ -185,7 +185,7 @@
     },
     "lar-plain": {
       "name": "دشت لار",
-      "page_name": "آب‌وهوای دشت لار",
+      "page_name": "دشت لار",
       "short_label": "دشت لار",
       "place_type": "meadow",
       "aliases": ["پارک ملی لار", "منطقه لار", "Lar Plain", "Lar National Park"],
@@ -207,7 +207,7 @@
     },
     "gol-zard-cave": {
       "name": "غار گل‌زرد",
-      "page_name": "آب‌وهوای غار گل‌زرد دماوند",
+      "page_name": "غار گل‌زرد دماوند",
       "short_label": "غار گل‌زرد",
       "place_type": "landmark",
       "aliases": ["غار گل زرد", "غار گل‌زرد پلور", "Gol Zard Cave"],
@@ -229,7 +229,7 @@
     },
     "qaleh-dokhtar-waterfall": {
       "name": "آبشار قلعه‌دختر",
-      "page_name": "آب‌وهوای آبشار قلعه‌دختر هراز",
+      "page_name": "آبشار قلعه‌دختر هراز",
       "short_label": "آبشار قلعه‌دختر",
       "place_type": "waterfall",
       "aliases": ["آبشار قلعه دختر", "آبشار امامزاده هاشم", "Qaleh Dokhtar Waterfall"],
@@ -251,7 +251,7 @@
     },
     "shahandasht-village": {
       "name": "روستای شاهاندشت",
-      "page_name": "آب‌وهوای روستای شاهاندشت لاریجان",
+      "page_name": "روستای شاهاندشت لاریجان",
       "short_label": "شاهاندشت",
       "place_type": "village",
       "aliases": ["شاهان دشت", "شاهاندشت لاریجان", "Shahandasht"],
@@ -273,7 +273,7 @@
     },
     "shahandasht-waterfall": {
       "name": "آبشار شاهاندشت",
-      "page_name": "آب‌وهوای آبشار شاهاندشت لاریجان",
+      "page_name": "آبشار شاهاندشت لاریجان",
       "short_label": "آبشار شاهاندشت",
       "place_type": "waterfall",
       "aliases": ["آبشار شاهان‌دشت", "آبشار بزرگ شاهاندشت", "Shahandasht Waterfall"],
@@ -295,7 +295,7 @@
     },
     "malek-bahman-castle": {
       "name": "قلعه ملک‌بهمن",
-      "page_name": "آب‌وهوای قلعه ملک‌بهمن شاهاندشت",
+      "page_name": "قلعه ملک‌بهمن شاهاندشت",
       "short_label": "قلعه ملک‌بهمن",
       "place_type": "landmark",
       "aliases": ["قلعه ملک بهمن", "قلعه شاهاندشت", "Malek Bahman Castle"],
@@ -317,7 +317,7 @@
     },
     "kafar-keli-cave": {
       "name": "دخمه‌های سنگی کافرکلی",
-      "page_name": "آب‌وهوای دخمه‌های سنگی کافرکلی هراز",
+      "page_name": "دخمه‌های سنگی کافرکلی هراز",
       "short_label": "کافرکلی",
       "place_type": "landmark",
       "aliases": ["غار کافرکلی", "کافر کلی", "Kafar Keli"],
@@ -339,7 +339,7 @@
     },
     "vana-village": {
       "name": "روستای وانه",
-      "page_name": "آب‌وهوای روستای وانه هراز",
+      "page_name": "روستای وانه هراز",
       "short_label": "وانه",
       "place_type": "village",
       "aliases": ["وَنه", "وانا", "روستا وانه", "Vana"],
@@ -361,7 +361,7 @@
     },
     "namar-village": {
       "name": "روستای نمار",
-      "page_name": "آب‌وهوای روستای نمار نمارستاق",
+      "page_name": "روستای نمار نمارستاق",
       "short_label": "نمار",
       "place_type": "village",
       "aliases": ["نمار", "نمارستاق", "روستا نمار", "Namar"],
@@ -383,7 +383,7 @@
     },
     "punjab-village": {
       "name": "روستای پنجاب",
-      "page_name": "آب‌وهوای روستای پنجاب هراز",
+      "page_name": "روستای پنجاب هراز",
       "short_label": "پنجاب",
       "place_type": "village",
       "aliases": ["پنجاب هراز", "روستا پنجاب", "Punjab Haraz"],
@@ -405,7 +405,7 @@
     },
     "deryouk-plain": {
       "name": "دشت دریُوک",
-      "page_name": "آب‌وهوای دشت دریُوک نمارستاق",
+      "page_name": "دشت دریُوک نمارستاق",
       "short_label": "دشت دریُوک",
       "place_type": "meadow",
       "aliases": ["دشت دریوک", "دشت دریُوک", "Deryouk Plain"],
@@ -427,7 +427,7 @@
     },
     "deryouk-waterfall": {
       "name": "آبشار دریُوک",
-      "page_name": "آب‌وهوای آبشار دریُوک نمارستاق",
+      "page_name": "آبشار دریُوک نمارستاق",
       "short_label": "آبشار دریُوک",
       "place_type": "waterfall",
       "aliases": ["آبشار دریوک", "آبشار نمارستاق", "Deryouk Waterfall"],
@@ -449,7 +449,7 @@
     },
     "lasem-village": {
       "name": "روستای لاسم",
-      "page_name": "آب‌وهوای روستای لاسم هراز",
+      "page_name": "روستای لاسم هراز",
       "short_label": "لاسم",
       "place_type": "village",
       "aliases": ["لاسم", "روستا لاسم", "Lasem"],
@@ -471,7 +471,7 @@
     },
     "kandelu-village": {
       "name": "روستای کندلو",
-      "page_name": "آب‌وهوای روستای کندلو لاریجان",
+      "page_name": "روستای کندلو لاریجان",
       "short_label": "کندلو",
       "place_type": "village",
       "aliases": ["کندلو لاریجان", "روستا کندلو", "Kandelu"],

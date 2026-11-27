@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-tashger-catalog-v1",
   "weather_points": {
     "tashger-zakin-trailhead": {
-      "name": "پای‌کار زاکین؛ مبدأ تشگر",
-      "page_name": "پای‌کار زاکین؛ مبدأ مسیر قلهٔ تشگر",
-      "short_label": "مبدأ زاکین",
+      "name": "پای‌کار زاکین",
+      "page_name": "پای‌کار زاکین",
+      "short_label": "زاکین",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["پای کار تشگر", "مبدأ زاکین", "مبدأ هماگ", "Tashger Zakin trailhead"],
@@ -42,9 +42,9 @@
       "climate": "alpine"
     },
     "tashger-tutang-trailhead": {
-      "name": "روستای توتنگ؛ مبدأ مسیر شمالی تشگر",
-      "page_name": "روستای توتنگ؛ مبدأ مسیر شمالی قلهٔ تشگر",
-      "short_label": "مبدأ توتنگ",
+      "name": "روستای توتنگ",
+      "page_name": "روستای توتنگ",
+      "short_label": "توتنگ",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["توتنگ هماگ", "مبدأ شمالی تشگر", "Tutang Tashger trailhead"],
@@ -198,7 +198,7 @@
     "tile_name": "تشگر",
     "name": "قلهٔ تشگر (هماگ)",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "هماگ · هرمزگان",
     "elevation_m": 3240,

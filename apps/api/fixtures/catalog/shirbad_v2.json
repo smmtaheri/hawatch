@@ -36,7 +36,7 @@
     },
     "shirbad-bojan-village": {
       "name": "روستای بوژان نیشابور",
-      "page_name": "روستای بوژان؛ مبدأ مسیر جنوبی شیرباد",
+      "page_name": "روستای بوژان",
       "short_label": "روستای بوژان",
       "place_type": "village",
       "aliases": [
@@ -90,7 +90,7 @@
     },
     "shirbad-bagh-hamzeh-trailhead": {
       "name": "پای‌کار باغ حمزه و استخر پرورش ماهی شیرباد",
-      "page_name": "پای‌کار باغ حمزه؛ مبدأ مسیر درهٔ نهل شیرباد",
+      "page_name": "پای‌کار باغ حمزه",
       "short_label": "پای‌کار باغ حمزه",
       "place_type": "trailhead",
       "aliases": [
@@ -307,7 +307,7 @@
     "tile_name": "شیرباد",
     "name": "قلهٔ شیرباد",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "رشته‌کوه بینالود · خراسان رضوی",
     "elevation_m": 3320,

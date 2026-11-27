@@ -33,7 +33,7 @@
     },
     "khersang-abnik-village": {
       "name": "روستای آبنیک",
-      "page_name": "روستای آبنیک؛ مبدأ مسیر خرسنگ",
+      "page_name": "روستای آبنیک",
       "short_label": "آبنیک",
       "place_type": "village",
       "aliases": [
@@ -98,7 +98,7 @@
     },
     "khersang-lari-gardan": {
       "name": "گردنهٔ ولاره در مسیر خرسنگ",
-      "page_name": "گردنهٔ ولاره؛ landmark مسیر خرسنگ",
+      "page_name": "گردنهٔ ولاره",
       "short_label": "گردنهٔ ولاره",
       "place_type": "pass",
       "aliases": [

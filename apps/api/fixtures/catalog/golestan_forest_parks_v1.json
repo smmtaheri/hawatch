@@ -3,7 +3,7 @@
   "weather_points": {
     "daland-forest-park": {
       "name": "پارک جنگلی دلند",
-      "page_name": "آب‌وهوای پارک جنگلی دلند رامیان",
+      "page_name": "پارک جنگلی دلند رامیان",
       "short_label": "پارک جنگلی دلند",
       "place_type": "forest",
       "category_key": "forest",
@@ -39,7 +39,7 @@
     },
     "qarq-forest-park": {
       "name": "پارک جنگلی قرق گرگان",
-      "page_name": "آب‌وهوای پارک جنگلی قرق گرگان",
+      "page_name": "پارک جنگلی قرق گرگان",
       "short_label": "پارک جنگلی قرق",
       "place_type": "forest",
       "category_key": "forest",

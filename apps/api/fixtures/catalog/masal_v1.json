@@ -120,7 +120,7 @@
       "elevation_source": "مختصات غار از OpenStreetMap و ترک دسترسی آویشو؛ ترک جاده‌ای/غارنوردی به‌عنوان Route پیاده منتشر نمی‌شود.",
       "climate": "forest_fog",
       "category_key": "cave",
-      "category": "غار و عارضهٔ طبیعی ماسال",
+      "category": "غار",
       "region": "ماسال · گیلان"
     },
     "vazan-waterfall": {
@@ -389,7 +389,7 @@
     },
     "dasht-e-masal-trailhead": {
       "name": "ییلاق دشتهٔ ماسال",
-      "page_name": "ییلاق دشته؛ مبدأ مسیر شاندرمن",
+      "page_name": "ییلاق دشته",
       "short_label": "ییلاق دشته",
       "place_type": "trailhead",
       "aliases": ["دشته ماسال", "ییلاق دشته", "Dasht-e Masal"],
@@ -406,7 +406,7 @@
       "elevation_source": "waypoint مبدأ دشته از دو ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "trailhead",
-      "category": "نقاط مسیر ماسال–شاندرمن",
+      "category": "",
       "region": "ماسال · گیلان"
     },
     "khoshke-darya-masal": {
@@ -428,7 +428,7 @@
       "elevation_source": "waypoint خشکه‌دریا از دو ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "meadow",
-      "category": "نقاط مسیر ماسال–شاندرمن",
+      "category": "",
       "region": "ماسال · گیلان"
     },
     "kuhsar-masal": {
@@ -450,7 +450,7 @@
       "elevation_source": "waypoint ییلاق کوهسار در دو ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "meadow",
-      "category": "نقاط مسیر ماسال–شاندرمن",
+      "category": "",
       "region": "شاندرمن · گیلان"
     },
     "lachur-masal": {
@@ -472,7 +472,7 @@
       "elevation_source": "waypoint ییلاق لچور در دو ترک مستقل؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "meadow",
-      "category": "نقاط مسیر ماسال–شاندرمن",
+      "category": "",
       "region": "شاندرمن · گیلان"
     },
     "masouleh-trailhead": {
@@ -494,7 +494,7 @@
       "elevation_source": "مبدأ بخش پیادهٔ دو ترک مستقل ماسوله–چسلی؛ ارتفاع با Open-Meteo GLO-90 DEM در preflight نهایی می‌شود.",
       "climate": "forest_fog",
       "category_key": "trailhead",
-      "category": "نقاط مسیر ماسوله–ماسال",
+      "category": "",
       "region": "ماسوله · گیلان"
     }
   },
@@ -530,7 +530,7 @@
     "masouleh-to-chesli": {
       "slug": "masouleh-chesli",
       "title": "پای‌کار ماسوله تا روستای چسلی",
-      "subtitle": "مسیر جنگلی ماسوله تا چسلی با عبور از روستاهای میانی مسیر ماسال",
+      "subtitle": "مسیر جنگلی ماسوله تا چسلی با عبور از روستاهای مسیر ماسال",
       "trail_label": "مسیر ماسوله–چسلی",
       "origin": "شهر ماسوله",
       "target_label": "روستای چسلی ماسال",

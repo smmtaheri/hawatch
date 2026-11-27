@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-kolon-bastak-catalog-v2",
   "weather_points": {
     "kolon-bastak-telecom-tower-trailhead": {
-      "name": "دکل مخابراتی گردنهٔ دیزین؛ مبدأ کلون‌بستک",
-      "page_name": "دکل مخابراتی گردنهٔ دیزین؛ مبدأ مسیر کلون‌بستک",
-      "short_label": "مبدأ دکل مخابراتی",
+      "name": "دکل مخابراتی گردنهٔ دیزین",
+      "page_name": "دکل مخابراتی گردنهٔ دیزین",
+      "short_label": "دکل دیزین",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["دکل مخابرات شمشک", "پارکینگ کلون‌بستک", "مبدأ جنوبی کلون‌بستک", "Kolon Bastak telecom trailhead"],
@@ -114,7 +114,7 @@
     "tile_name": "کلون‌بستک",
     "name": "قلهٔ کلون‌بستک (تلاغار)",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · شمشک و دیزین",
     "elevation_m": 4138,

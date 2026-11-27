@@ -26,7 +26,7 @@
     },
     "shah-alborz-hasanjoun-village": {
       "name": "روستای حسنجون طالقان",
-      "page_name": "روستای حسنجون؛ مبدأ مسیر شاه‌البرز",
+      "page_name": "روستای حسنجون",
       "short_label": "روستای حسنجون",
       "place_type": "village",
       "aliases": ["حسنجون", "حسن‌جون", "روستا حسنجون", "Hasanjoun village"],
@@ -69,7 +69,7 @@
     },
     "shah-alborz-dineh-rud-village": {
       "name": "روستای دینه‌رود الموت",
-      "page_name": "روستای دینه‌رود؛ مبدأ مسیر شمالی شاه‌البرز",
+      "page_name": "روستای دینه‌رود",
       "short_label": "روستای دینه‌رود",
       "place_type": "village",
       "aliases": ["دینه رود", "دینه‌رود", "روستا دینه‌رود", "Dineh Rud village"],
@@ -208,7 +208,7 @@
     "tile_name": "شاه‌البرز",
     "name": "قلهٔ شاه‌البرز",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز غربی · طالقان و الموت",
     "elevation_m": 4170,

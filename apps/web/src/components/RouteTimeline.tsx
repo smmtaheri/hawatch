@@ -18,10 +18,10 @@ export function RouteTimeline({
   return (
     <div className="route-linear-panel">
       <div className="route-linear-endpoints" aria-hidden="true">
-        <span>مبدا · {origin}</span>
-        <span>مقصد · {target}</span>
+        <span>شروع مسیر · {origin}</span>
+        <span>پایان مسیر · {target}</span>
       </div>
-      <div className="route-linear-track" aria-label={`نقاط مسیر ${title}`}>
+      <div className="route-linear-track" aria-label={`بخش‌های مسیر ${title}`}>
         {points.map((point, index) => {
           const linkTarget = pointHref ? pointHref(point) : buildRoutePointLink(point.href, undefined);
           return (

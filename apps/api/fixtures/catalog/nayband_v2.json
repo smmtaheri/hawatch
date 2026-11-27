@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-nayband-catalog-v2",
   "weather_points": {
     "nayband-aliabad-trailhead": {
-      "name": "پای‌کار علی‌آباد؛ مبدأ نایبند",
-      "page_name": "پای‌کار علی‌آباد؛ مبدأ مسیر قلهٔ نایبند",
-      "short_label": "پای‌کار نایبند",
+      "name": "پای‌کار علی‌آباد",
+      "page_name": "پای‌کار علی‌آباد",
+      "short_label": "علی‌آباد",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": [
@@ -182,7 +182,7 @@
     "tile_name": "نایبند",
     "name": "قلهٔ نایبند",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "نایبند · خراسان جنوبی",
     "elevation_m": 3005,

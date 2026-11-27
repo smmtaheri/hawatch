@@ -3,7 +3,7 @@
   "weather_points": {
     "amir-kabir-dam": {
       "name": "سد امیرکبیر",
-      "page_name": "آب‌وهوای سد امیرکبیر جادهٔ چالوس",
+      "page_name": "سد امیرکبیر جادهٔ چالوس",
       "short_label": "سد امیرکبیر",
       "place_type": "lake",
       "category_key": "dam",
@@ -30,7 +30,7 @@
     },
     "varian-village": {
       "name": "روستای واریان",
-      "page_name": "آب‌وهوای روستای واریان جادهٔ چالوس",
+      "page_name": "روستای واریان جادهٔ چالوس",
       "short_label": "واریان",
       "place_type": "village",
       "category_key": "village",
@@ -57,7 +57,7 @@
     },
     "asara-city": {
       "name": "شهر آسارا",
-      "page_name": "آب‌وهوای شهر آسارا در جادهٔ چالوس",
+      "page_name": "شهر آسارا در جادهٔ چالوس",
       "short_label": "آسارا",
       "place_type": "city",
       "category_key": "city",
@@ -83,7 +83,7 @@
     },
     "arangeh-village": {
       "name": "روستای ارنگه",
-      "page_name": "آب‌وهوای روستای ارنگه جادهٔ چالوس",
+      "page_name": "روستای ارنگه جادهٔ چالوس",
       "short_label": "ارنگه",
       "place_type": "village",
       "category_key": "village",
@@ -110,7 +110,7 @@
     },
     "haft-cheshmeh-waterfall": {
       "name": "آبشار هفت‌چشمه",
-      "page_name": "آب‌وهوای آبشار هفت‌چشمهٔ ارنگه",
+      "page_name": "آبشار هفت‌چشمهٔ ارنگه",
       "short_label": "هفت‌چشمه",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -137,7 +137,7 @@
     },
     "sepahsalar-village": {
       "name": "روستای سپهسالار",
-      "page_name": "آب‌وهوای روستای سپهسالار جادهٔ چالوس",
+      "page_name": "روستای سپهسالار جادهٔ چالوس",
       "short_label": "سپهسالار",
       "place_type": "village",
       "category_key": "village",
@@ -164,7 +164,7 @@
     },
     "sepahsalar-waterfall": {
       "name": "آبشار سپهسالار",
-      "page_name": "آب‌وهوای آبشار سپهسالار آسارا",
+      "page_name": "آبشار سپهسالار آسارا",
       "short_label": "آبشار سپهسالار",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -191,7 +191,7 @@
     },
     "pol-khwab-village": {
       "name": "روستای پل‌خواب",
-      "page_name": "آب‌وهوای روستای پل‌خواب جادهٔ چالوس",
+      "page_name": "روستای پل‌خواب جادهٔ چالوس",
       "short_label": "پل‌خواب",
       "place_type": "village",
       "category_key": "village",
@@ -218,7 +218,7 @@
     },
     "nesa-village": {
       "name": "روستای نسا",
-      "page_name": "آب‌وهوای روستای نسا جادهٔ چالوس",
+      "page_name": "روستای نسا جادهٔ چالوس",
       "short_label": "نسا",
       "place_type": "village",
       "category_key": "village",
@@ -244,7 +244,7 @@
     },
     "gachsar-village": {
       "name": "روستای گچسر",
-      "page_name": "آب‌وهوای روستای گچسر جادهٔ چالوس",
+      "page_name": "روستای گچسر جادهٔ چالوس",
       "short_label": "گچسر",
       "place_type": "village",
       "category_key": "village",
@@ -271,7 +271,7 @@
     },
     "yakh-morad-cave": {
       "name": "غار یخ‌مراد",
-      "page_name": "آب‌وهوای غار یخ‌مراد گچسر",
+      "page_name": "غار یخ‌مراد گچسر",
       "short_label": "غار یخ‌مراد",
       "place_type": "landmark",
       "category_key": "cave",
@@ -298,7 +298,7 @@
     },
     "azadbar-village": {
       "name": "روستای آزادبر",
-      "page_name": "آب‌وهوای روستای آزادبر گچسر",
+      "page_name": "روستای آزادبر گچسر",
       "short_label": "آزادبر",
       "place_type": "village",
       "category_key": "village",
@@ -325,7 +325,7 @@
     },
     "siah-bisheh-village": {
       "name": "روستای سیاه‌بیشه",
-      "page_name": "آب‌وهوای روستای سیاه‌بیشه جادهٔ چالوس",
+      "page_name": "روستای سیاه‌بیشه جادهٔ چالوس",
       "short_label": "سیاه‌بیشه",
       "place_type": "village",
       "category_key": "village",
@@ -352,7 +352,7 @@
     },
     "valiabad-chalus": {
       "name": "روستای ولی‌آباد چالوس",
-      "page_name": "آب‌وهوای روستای ولی‌آباد چالوس",
+      "page_name": "روستای ولی‌آباد چالوس",
       "short_label": "ولی‌آباد",
       "place_type": "village",
       "category_key": "village",
@@ -379,7 +379,7 @@
     },
     "harijan-village": {
       "name": "روستای هریجان",
-      "page_name": "آب‌وهوای روستای هریجان جادهٔ چالوس",
+      "page_name": "روستای هریجان جادهٔ چالوس",
       "short_label": "هریجان",
       "place_type": "village",
       "category_key": "village",
@@ -406,7 +406,7 @@
     },
     "harijan-waterfall": {
       "name": "آبشار هریجان",
-      "page_name": "آب‌وهوای آبشار هریجان چالوس",
+      "page_name": "آبشار هریجان چالوس",
       "short_label": "آبشار هریجان",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -433,7 +433,7 @@
     },
     "marzanabad-city": {
       "name": "شهر مرزن‌آباد",
-      "page_name": "آب‌وهوای شهر مرزن‌آباد چالوس",
+      "page_name": "شهر مرزن‌آباد چالوس",
       "short_label": "مرزن‌آباد",
       "place_type": "city",
       "category_key": "city",
@@ -460,7 +460,7 @@
     },
     "chalus-city": {
       "name": "شهر چالوس",
-      "page_name": "آب‌وهوای شهر چالوس",
+      "page_name": "شهر چالوس",
       "short_label": "چالوس",
       "place_type": "city",
       "category_key": "city",

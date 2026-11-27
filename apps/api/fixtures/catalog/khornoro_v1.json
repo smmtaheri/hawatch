@@ -25,7 +25,7 @@
     },
     "khornoro-arim-village": {
       "name": "روستای آریم سوادکوه",
-      "page_name": "روستای آریم؛ مبدأ مسیر خرونرو",
+      "page_name": "روستای آریم",
       "short_label": "روستای آریم",
       "place_type": "village",
       "aliases": ["آریم", "روستا آریم", "Arim village"],
@@ -46,7 +46,7 @@
     },
     "khornoro-arim-tarom-cabin": {
       "name": "کلبهٔ تاروم در مسیر آریم",
-      "page_name": "کلبهٔ تاروم؛ عارضهٔ مسیر آریم به خرونرو",
+      "page_name": "کلبهٔ تاروم",
       "short_label": "کلبهٔ تاروم",
       "place_type": "shelter",
       "aliases": ["کلبه تارو", "کلبه تاروم", "Tarom cabin"],
@@ -86,7 +86,7 @@
     },
     "khornoro-sangdeh-village": {
       "name": "روستای سنگده سوادکوه",
-      "page_name": "روستای سنگده؛ مبدأ مسیر خرونرو",
+      "page_name": "روستای سنگده",
       "short_label": "روستای سنگده",
       "place_type": "village",
       "aliases": ["سنگده", "روستا سنگده", "Sangdeh village"],
@@ -173,7 +173,7 @@
     },
     "khornoro-varpi-village": {
       "name": "روستای ورپی سوادکوه",
-      "page_name": "روستای ورپی؛ مبدأ مسیر خرونرو",
+      "page_name": "روستای ورپی",
       "short_label": "روستای ورپی",
       "place_type": "village",
       "aliases": ["ورپی", "روستا ورپی", "Varpi village"],
@@ -215,7 +215,7 @@
     },
     "khornoro-varpi-sheepfold": {
       "name": "گوسفندسرای خرو در مسیر ورپی",
-      "page_name": "گوسفندسرای خرو؛ عارضهٔ مسیر ورپی به خرونرو",
+      "page_name": "گوسفندسرای خرو",
       "short_label": "گوسفندسرای خرو",
       "place_type": "camp",
       "aliases": ["گوسفندسرا خرو", "خرو ورپی", "Kharou sheepfold"],
@@ -325,7 +325,7 @@
     "tile_name": "خرونرو",
     "name": "قلهٔ خرونرو",
     "short_category": "کوه",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز شرقی · سوادکوه",
     "elevation_m": 3520,

@@ -26,7 +26,7 @@
     },
     "sanboran-tian-village": {
       "name": "روستای تیان لرستان",
-      "page_name": "روستای تیان؛ مبدأ مسیر سنبران",
+      "page_name": "روستای تیان",
       "short_label": "روستای تیان",
       "place_type": "village",
       "aliases": ["تیان", "طیان", "روستا تیان", "Tiyan village"],
@@ -48,7 +48,7 @@
     },
     "sanboran-bidastaneh-village": {
       "name": "روستای بیدستانه",
-      "page_name": "روستای بیدستانه؛ مبدأ مسیر سنبران",
+      "page_name": "روستای بیدستانه",
       "short_label": "روستای بیدستانه",
       "place_type": "village",
       "aliases": ["بیدستانه", "روستا بیدستانه", "Bidastaneh village"],
@@ -336,7 +336,7 @@
     "tile_name": "سنبران",
     "name": "قلهٔ سنبران",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "اشترانکوه · لرستان",
     "elevation_m": 4150,

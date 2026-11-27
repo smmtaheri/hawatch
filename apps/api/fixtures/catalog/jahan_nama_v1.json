@@ -3,7 +3,7 @@
   "weather_points": {
     "jahan-nama-protected-area": {
       "name": "منطقهٔ حفاظت‌شدهٔ جهان‌نما",
-      "page_name": "آب‌وهوای منطقهٔ حفاظت‌شدهٔ جهان‌نما",
+      "page_name": "منطقهٔ حفاظت‌شدهٔ جهان‌نما",
       "short_label": "منطقهٔ جهان‌نما",
       "place_type": "forest",
       "category_key": "forest",
@@ -39,7 +39,7 @@
     },
     "jahan-nama-village": {
       "name": "روستای جهان‌نما گلستان",
-      "page_name": "آب‌وهوای روستای جهان‌نما گلستان",
+      "page_name": "روستای جهان‌نما گلستان",
       "short_label": "روستای جهان‌نما",
       "place_type": "village",
       "category_key": "village",
@@ -76,7 +76,7 @@
     },
     "derazno-village": {
       "name": "روستای درازنو گلستان",
-      "page_name": "آب‌وهوای روستای درازنو گلستان",
+      "page_name": "روستای درازنو گلستان",
       "short_label": "روستای درازنو",
       "place_type": "village",
       "category_key": "village",
@@ -111,7 +111,7 @@
     },
     "barankoh-waterfall": {
       "name": "آبشار باران‌کوه گلستان",
-      "page_name": "آب‌وهوای آبشار باران‌کوه گلستان",
+      "page_name": "آبشار باران‌کوه گلستان",
       "short_label": "آبشار باران‌کوه",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -147,7 +147,7 @@
     },
     "behesht-baran-waterfall": {
       "name": "آبشار بهشت باران گلستان",
-      "page_name": "آب‌وهوای آبشار بهشت باران گلستان",
+      "page_name": "آبشار بهشت باران گلستان",
       "short_label": "آبشار بهشت باران",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -186,7 +186,7 @@
       "short_label": "تخت‌میرزا",
       "place_type": "shelter",
       "category_key": "landmark",
-      "category": "نقاط مسیر جهان‌نما",
+      "category": "",
       "region": "جهان‌نما · کردکوی · گلستان",
       "aliases": [
         "تخت میرزا",

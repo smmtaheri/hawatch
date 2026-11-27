@@ -8,12 +8,12 @@ import json
 from django.core.cache import cache
 from django.db.models import Prefetch
 
-from hawatch.modules.catalog.identity import category_key_for_point
+from hawatch.modules.catalog.identity import category_key_for_point, public_point_display_name, public_route_label
 from hawatch.modules.catalog.search_text import point_search_terms, route_search_terms
 from hawatch.modules.forecasts.models import WeatherPoint
 from hawatch.modules.routes.models import Route, RoutePoint
 
-SEARCH_INDEX_CACHE_KEY = "catalog:search-index:v2"
+SEARCH_INDEX_CACHE_KEY = "catalog:search-index:v3"
 SEARCH_INDEX_CACHE_SECONDS = 300
 
 
@@ -39,7 +39,7 @@ def _build_search_index() -> dict:
         ]))
         points.append({
             "slug": point.slug,
-            "label": point.page_name or point.name,
+            "label": public_point_display_name(point),
             "terms": terms,
             "hint": hint,
             "href": f"/points/{point.slug}",
@@ -57,13 +57,12 @@ def _build_search_index() -> dict:
         terms = route_search_terms(route, linked_points)
         if not terms:
             continue
-        count = len(linked_points)
-        hint = f"{count} نقطه"
+        hint = ""
         if route.distance_km is not None:
-            hint += f" · {route.distance_km} کیلومتر"
+            hint = f"{route.distance_km} کیلومتر"
         routes.append({
             "slug": route.slug,
-            "label": route.title,
+            "label": public_route_label(route.title),
             "terms": terms,
             "hint": hint,
             "href": f"/routes/{route.slug}",

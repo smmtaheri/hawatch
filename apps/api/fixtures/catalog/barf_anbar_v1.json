@@ -35,7 +35,7 @@
     },
     "barf-anbar-fordo-trailhead": {
       "name": "پای‌کار باغ‌های فردو",
-      "page_name": "پای‌کار باغ‌های فردو؛ مبدأ مسیر برف‌انبار",
+      "page_name": "پای‌کار باغ‌های فردو",
       "short_label": "پای‌کار فردو",
       "place_type": "trailhead",
       "aliases": [
@@ -63,7 +63,7 @@
     },
     "barf-anbar-four-imamzadeh": {
       "name": "چهارامامزادهٔ فردو",
-      "page_name": "چهارامامزادهٔ فردو؛ مبدأ صعود برف‌انبار",
+      "page_name": "چهارامامزادهٔ فردو",
       "short_label": "چهارامامزاده",
       "place_type": "trailhead",
       "aliases": [
@@ -116,7 +116,7 @@
     },
     "barf-anbar-ahmadabad-trailhead": {
       "name": "قنات احمدآباد فردو",
-      "page_name": "قنات احمدآباد فردو؛ مبدأ مسیر جایگزین برف‌انبار",
+      "page_name": "قنات احمدآباد فردو",
       "short_label": "احمدآباد فردو",
       "place_type": "trailhead",
       "aliases": [
@@ -306,7 +306,7 @@
     "tile_name": "برف‌انبار",
     "name": "قلهٔ برف‌انبار",
     "short_category": "قله",
-    "category": "قله و مسیرهای استان قم",
+    "category": "",
     "category_key": "mountain",
     "region": "استان قم · بخش کهک · روستای فردو",
     "elevation_m": 3224,

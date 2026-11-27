@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-atash-kuh-catalog-v2",
   "weather_points": {
     "atash-kuh-afjeh-trailhead": {
-      "name": "مبدأ مسیر آتش‌کوه؛ افجه",
-      "page_name": "مبدأ مسیر آتش‌کوه از افجه",
-      "short_label": "مبدأ افجه",
+      "name": "پارکینگ افجه",
+      "page_name": "پارکینگ افجه",
+      "short_label": "افجه",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["مبدأ آتش کوه افجه", "پارکینگ افجه آتشکوه", "Afjeh Atash Kuh trailhead"],
@@ -100,9 +100,9 @@
     "afjeh-saka-atash-kuh": {
       "slug": "afjeh-saka-atash-kuh",
       "title": "افجه تا قلهٔ آتش‌کوه از مسیر ساکا",
-      "subtitle": "از مبدأ افجه، آبشار سوستون و قلهٔ ساکا تا آتش‌کوه",
+      "subtitle": "از افجه، آبشار سوستون و قلهٔ ساکا تا آتش‌کوه",
       "trail_label": "مسیر افجه–ساکا–آتش‌کوه",
-      "origin": "مبدأ مسیر آتش‌کوه؛ افجه",
+      "origin": "افجه",
       "target_label": "قلهٔ آتش‌کوه",
       "region": "البرز مرکزی · لواسانات و دشت هویج",
       "featured": true,
@@ -194,7 +194,7 @@
     "tile_name": "آتش‌کوه",
     "name": "قلهٔ آتش‌کوه",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · لواسانات و دشت هویج",
     "elevation_m": 3726,

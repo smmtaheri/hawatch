@@ -34,7 +34,7 @@
     },
     "paraw-environmental-parking": {
       "name": "پارکینگ حفاظت محیط‌زیست پراو",
-      "page_name": "پارکینگ حفاظت محیط‌زیست؛ مبدأ مسیر قلهٔ پراو",
+      "page_name": "پارکینگ حفاظت محیط‌زیست",
       "short_label": "پارکینگ پراو",
       "place_type": "parking",
       "aliases": [
@@ -205,7 +205,7 @@
     "tile_name": "پراو",
     "name": "قلهٔ پراو",
     "short_category": "قله",
-    "category": "قله و مسیرهای پراو · کرمانشاه",
+    "category": "",
     "category_key": "mountain",
     "region": "رشته‌کوه پراو · کرمانشاه",
     "elevation_m": 3324,

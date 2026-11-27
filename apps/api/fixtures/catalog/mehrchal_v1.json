@@ -36,9 +36,9 @@
       "image_alt": "روستای گرمابدر"
     },
     "mehrchal-imameh-trailhead": {
-      "name": "مبدأ مسیر مهرچال؛ امامه بالا",
-      "page_name": "مبدأ مسیر مهرچال از امامه",
-      "short_label": "مبدأ امامه",
+      "name": "امامهٔ بالا",
+      "page_name": "امامهٔ بالا",
+      "short_label": "امامه",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["مبدأ مهرچال امامه", "مهرچال از امامه", "Imameh Mehrchal trailhead"],
@@ -82,9 +82,9 @@
       "climate": "alpine"
     },
     "mehrchal-garmabdar-trailhead": {
-      "name": "مبدأ مسیر شمالی مهرچال؛ گرمابدر",
-      "page_name": "مبدأ مسیر مهرچال از گرمابدر",
-      "short_label": "مبدأ گرمابدر",
+      "name": "گرمابدر",
+      "page_name": "گرمابدر",
+      "short_label": "گرمابدر",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["مبدأ مهرچال گرمابدر", "مهرچال از گرمابدر", "Garmabdar Mehrchal trailhead"],
@@ -157,9 +157,9 @@
     "imameh-mehrchal": {
       "slug": "imameh-mehrchal",
       "title": "امامه تا قلهٔ مهرچال",
-      "subtitle": "از مبدأ امامه و چشمهٔ تنگ مهرچال تا قله",
+      "subtitle": "از امامه و چشمهٔ تنگ مهرچال تا قله",
       "trail_label": "مسیر امامه–مهرچال",
-      "origin": "مبدأ مسیر مهرچال؛ امامه بالا",
+      "origin": "امامه بالا",
       "target_label": "قلهٔ مهرچال",
       "region": "البرز مرکزی · امامه و دشت مهرچال",
       "featured": true,
@@ -243,9 +243,9 @@
     "garmabdar-pirzan-mehrchal": {
       "slug": "garmabdar-pirzan-mehrchal",
       "title": "گرمابدر تا مهرچال از مسیر پیرزن‌کلون",
-      "subtitle": "از مبدأ گرمابدر، پیرزن‌کلون و گردنهٔ شمالی تا مهرچال",
+      "subtitle": "از گرمابدر، پیرزن‌کلون و گردنهٔ شمالی تا مهرچال",
       "trail_label": "مسیر گرمابدر–پیرزن‌کلون–مهرچال",
-      "origin": "مبدأ مسیر شمالی مهرچال؛ گرمابدر",
+      "origin": "گرمابدر",
       "target_label": "قلهٔ مهرچال",
       "region": "البرز مرکزی · گرمابدر و یال شمالی مهرچال",
       "featured": false,
@@ -332,7 +332,7 @@
     "tile_name": "مهرچال",
     "name": "قلهٔ مهرچال",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · امامه، گرمابدر و دشت مهرچال",
     "elevation_m": 3877,

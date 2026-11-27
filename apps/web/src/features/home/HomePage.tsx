@@ -79,7 +79,7 @@ export function HomePage() {
           <section className="popular" id="search-results">
             <h2>مقصدهای محبوب</h2>
             {status === "loading" ? (
-              <LoadingState label="در حال بارگذاری نقاط…" />
+              <LoadingState label="در حال بارگذاری مقصدها…" />
             ) : null}
             {status === "error" ? <p role="alert">بارگذاری صفحه کامل نشده؛ لطفاً صفحه را رفرش کنید.</p> : null}
             <div className="popular-grid">
@@ -100,7 +100,7 @@ export function HomePage() {
           <aside className="home-stats" aria-label="آمار کاتالوگ هواچ">
             <div>
               <strong>{counts.points.toLocaleString("fa-IR")}</strong>
-              <span>نقطهٔ فعال</span>
+              <span>مکان فعال</span>
             </div>
             <div>
               <strong>{counts.routes.toLocaleString("fa-IR")}</strong>

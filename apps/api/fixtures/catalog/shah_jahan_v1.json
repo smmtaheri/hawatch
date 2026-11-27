@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-shah-jahan-catalog-v1",
   "weather_points": {
     "shah-jahan-trailhead": {
-      "name": "پارکینگ بالادست رویین؛ مبدأ شاه‌جهان",
-      "page_name": "پارکینگ بالادست رویین در مسیر شاه‌جهان",
-      "short_label": "مبدأ شاه‌جهان",
+      "name": "پارکینگ بالادست رویین",
+      "page_name": "پارکینگ بالادست رویین",
+      "short_label": "پارکینگ رویین",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["پارکینگ شاه‌جهان", "مبدأ رویین", "شاه‌جهان از رویین", "Shah Jahan trailhead"],
@@ -122,7 +122,7 @@
     "tile_name": "شاه‌جهان",
     "name": "قلهٔ شاه‌جهان",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "آلاداغ · خراسان شمالی",
     "elevation_m": 3073,

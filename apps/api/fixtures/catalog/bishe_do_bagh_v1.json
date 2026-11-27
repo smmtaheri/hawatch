@@ -3,9 +3,9 @@
   "primary_point": "bishe-do-bagh",
   "weather_points": {
     "bishe-do-bagh-trailhead": {
-      "name": "پای‌کار پیادهٔ ریگ‌جن از مزرعهٔ پستهٔ الله‌آباد",
-      "page_name": "مبدأ پیاده‌روی بیشهٔ دو باغ در ریگ‌جن",
-      "short_label": "پای‌کار ریگ‌جن",
+      "name": "مزرعهٔ پستهٔ الله‌آباد",
+      "page_name": "مزرعهٔ پستهٔ الله‌آباد",
+      "short_label": "الله‌آباد",
       "place_type": "trailhead",
       "category_key": "desert",
       "aliases": ["مزرعهٔ پستهٔ الله‌آباد", "شروع پیاده‌روی ریگ‌جن"],
@@ -75,7 +75,7 @@
     },
     "bishe-do-bagh": {
       "name": "بیشهٔ دو باغ ریگ‌جن",
-      "page_name": "آب‌وهوای بیشهٔ دو باغ در ریگ‌جن",
+      "page_name": "بیشهٔ دو باغ در ریگ‌جن",
       "short_label": "بیشهٔ دو باغ",
       "place_type": "desert",
       "category_key": "desert",

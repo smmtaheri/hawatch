@@ -2,12 +2,12 @@
   "catalog_version": "hawatch-chelcheli-catalog-v1",
   "weather_points": {
     "chelcheli-cheh-ja-village": {
-      "name": "روستای چه‌جا؛ مبدأ مسیر چلچلی",
-      "page_name": "روستای چه‌جا؛ مبدأ مسیر قلهٔ چلچلی",
+      "name": "روستای چه‌جا",
+      "page_name": "روستای چه‌جا",
       "short_label": "روستای چه‌جا",
       "place_type": "village",
       "category_key": "village",
-      "category": "قله‌ها و مسیرهای کوهستانی گلستان",
+      "category": "",
       "region": "دهنهٔ محمدآباد · فاضل‌آباد · گلستان",
       "aliases": [
         "چه‌جا",
@@ -39,7 +39,7 @@
       "short_label": "چشمهٔ چلچلی",
       "place_type": "spring",
       "category_key": "spring",
-      "category": "قله‌ها و مسیرهای کوهستانی گلستان",
+      "category": "",
       "region": "دهنهٔ محمدآباد · فاضل‌آباد · گلستان",
       "aliases": [
         "چشمه چلچلی",
@@ -69,7 +69,7 @@
       "short_label": "قلهٔ چلچلی",
       "place_type": "summit",
       "category_key": "mountain",
-      "category": "قله‌ها و مسیرهای کوهستانی گلستان",
+      "category": "",
       "region": "دهنهٔ محمدآباد · فاضل‌آباد · گلستان",
       "aliases": [
         "چلچلی",
@@ -160,7 +160,7 @@
     "tile_name": "چلچلی",
     "name": "قلهٔ چلچلی",
     "short_category": "قله",
-    "category": "قله‌ها و مسیرهای کوهستانی گلستان",
+    "category": "",
     "category_key": "mountain",
     "region": "دهنهٔ محمدآباد · فاضل‌آباد · گلستان",
     "elevation_m": 3105,

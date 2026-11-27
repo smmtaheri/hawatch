@@ -34,10 +34,10 @@
   "routes": {
     "chin_kalagh_to_sarbazark": {
       "slug": "chin-kalagh-sarbazark",
-      "title": "مبدأ بام تهران تا قلهٔ سربازارک",
+      "title": "بام تهران تا قلهٔ سربازارک",
       "subtitle": "خط‌الرأس چین‌کلاغ، پلنگچال و اشترگردن تا قلهٔ سربازارک",
       "trail_label": "مسیر بام تهران–سربازارک",
-      "origin": "مبدأ شهرک بام تهران",
+      "origin": "شهرک بام تهران",
       "target_label": "قلهٔ سربازارک",
       "region": "البرز مرکزی · تهران",
       "featured": true,
@@ -126,7 +126,7 @@
     "tile_name": "سربازارک",
     "name": "قلهٔ سربازارک",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز مرکزی · تهران",
     "elevation_m": 3847,

@@ -4,7 +4,7 @@
   "weather_points": {
     "bisheh-waterfall": {
       "name": "آبشار بیشه",
-      "page_name": "آب‌وهوای آبشار بیشه لرستان",
+      "page_name": "آبشار بیشه لرستان",
       "short_label": "آبشار بیشه",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -36,7 +36,7 @@
     },
     "bisheh-village": {
       "name": "روستای بیشه",
-      "page_name": "آب‌وهوای روستای بیشهٔ لرستان",
+      "page_name": "روستای بیشهٔ لرستان",
       "short_label": "روستای بیشه",
       "place_type": "village",
       "category_key": "village",

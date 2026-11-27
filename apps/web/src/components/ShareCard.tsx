@@ -120,7 +120,7 @@ export function ShareCard({ forecast }: { forecast: RouteForecast }) {
             <strong>{decision.start}</strong>
           </div>
           <div className="trip-fact">
-            <small>رسیدن به نقطه</small>
+            <small>پایان مسیر</small>
             <strong>{pending ? "نامشخص" : decision.finish}</strong>
           </div>
           <div className="trip-fact">
@@ -136,13 +136,13 @@ export function ShareCard({ forecast }: { forecast: RouteForecast }) {
         </div>
         {pending ? (
           <p className="timing-pending-notice" role="status">
-            زمان‌بندی دقیق مسیر هنوز نهایی نشده است؛ زمان رسیدن به نقاط فعلاً در
+            زمان‌بندی دقیق مسیر هنوز نهایی نشده است؛ زمان رسیدن فعلاً در
             دسترس نیست.
           </p>
         ) : null}
         {incomplete ? (
           <p className="forecast-data-notice" role="status">
-            پیش‌بینی بعضی نقاط در زمان رسیدن در دسترس نیست؛ ارزیابی هوا کامل
+            پیش‌بینی بعضی بخش‌های مسیر در زمان رسیدن در دسترس نیست؛ ارزیابی هوا کامل
             نیست.
           </p>
         ) : null}

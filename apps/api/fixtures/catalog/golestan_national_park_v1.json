@@ -4,7 +4,7 @@
   "weather_points": {
     "golestan-national-park": {
       "name": "پارک ملی گلستان",
-      "page_name": "آب‌وهوای پارک ملی گلستان",
+      "page_name": "پارک ملی گلستان",
       "short_label": "پارک ملی گلستان",
       "place_type": "forest",
       "category_key": "forest",
@@ -40,7 +40,7 @@
     },
     "tangrah-village": {
       "name": "روستای تنگراه گلستان",
-      "page_name": "آب‌وهوای روستای تنگراه گلستان",
+      "page_name": "روستای تنگراه گلستان",
       "short_label": "تنگراه",
       "place_type": "village",
       "category_key": "village",
@@ -76,7 +76,7 @@
     },
     "aghsu-waterfall": {
       "name": "آبشار آق‌سو پارک ملی گلستان",
-      "page_name": "آب‌وهوای آبشار آق‌سو پارک ملی گلستان",
+      "page_name": "آبشار آق‌سو پارک ملی گلستان",
       "short_label": "آبشار آق‌سو",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -111,11 +111,11 @@
     },
     "almeh-valley": {
       "name": "درهٔ آلمه پارک ملی گلستان",
-      "page_name": "آب‌وهوای درهٔ آلمه پارک ملی گلستان",
+      "page_name": "درهٔ آلمه پارک ملی گلستان",
       "short_label": "آلمه",
       "place_type": "landmark",
       "category_key": "valley",
-      "category": "نقاط طبیعت‌گردی گلستان",
+      "category": "",
       "region": "آلمه · پارک ملی گلستان",
       "aliases": [
         "آلمه گلستان",
@@ -146,7 +146,7 @@
     },
     "mirza-baylu-plain": {
       "name": "دشت میرزابایلو پارک ملی گلستان",
-      "page_name": "آب‌وهوای دشت میرزابایلو پارک ملی گلستان",
+      "page_name": "دشت میرزابایلو پارک ملی گلستان",
       "short_label": "دشت میرزابایلو",
       "place_type": "meadow",
       "category_key": "meadow",

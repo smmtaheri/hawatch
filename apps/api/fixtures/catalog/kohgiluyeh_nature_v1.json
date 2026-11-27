@@ -4,7 +4,7 @@
   "weather_points": {
     "kooh-gol-lake": {
       "name": "دریاچهٔ کوه‌گل",
-      "page_name": "آب‌وهوای دریاچهٔ کوه‌گل سی‌سخت",
+      "page_name": "دریاچهٔ کوه‌گل سی‌سخت",
       "short_label": "دریاچهٔ کوه‌گل",
       "place_type": "lake",
       "category_key": "lake",
@@ -44,7 +44,7 @@
     },
     "yasuj-waterfall": {
       "name": "آبشار یاسوج",
-      "page_name": "آب‌وهوای آبشار یاسوج",
+      "page_name": "آبشار یاسوج",
       "short_label": "آبشار یاسوج",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -81,7 +81,7 @@
     },
     "tang-tameradi-waterfalls": {
       "name": "آبشارهای تنگ تامرادی",
-      "page_name": "آب‌وهوای آبشارهای تنگ تامرادی یاسوج",
+      "page_name": "آبشارهای تنگ تامرادی یاسوج",
       "short_label": "آبشارهای تامرادی",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -121,7 +121,7 @@
     },
     "cheshmeh-belqays-garden": {
       "name": "باغ چشمه‌بلقیس چرام",
-      "page_name": "آب‌وهوای باغ چشمه‌بلقیس چرام",
+      "page_name": "باغ چشمه‌بلقیس چرام",
       "short_label": "چشمه‌بلقیس",
       "place_type": "landmark",
       "category_key": "landmark",
@@ -161,7 +161,7 @@
     },
     "hoz-dal-central": {
       "name": "قلهٔ حوض‌دال مرکزی",
-      "page_name": "آب‌وهوای قلهٔ حوض‌دال مرکزی دنا",
+      "page_name": "قلهٔ حوض‌دال مرکزی دنا",
       "short_label": "حوض‌دال مرکزی",
       "place_type": "summit",
       "category_key": "mountain",
@@ -201,7 +201,7 @@
     },
     "pazan-pir": {
       "name": "قلهٔ پازن‌پیر دنا",
-      "page_name": "آب‌وهوای قلهٔ پازن‌پیر دنا",
+      "page_name": "قلهٔ پازن‌پیر دنا",
       "short_label": "پازن‌پیر",
       "place_type": "summit",
       "category_key": "mountain",

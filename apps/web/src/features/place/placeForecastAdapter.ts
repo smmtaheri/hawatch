@@ -32,7 +32,7 @@ export function adaptPlaceForecast(payload: PlaceForecastResponse): PlaceForecas
     [];
   const title =
     payload.related_routes_title ??
-    "مسیرهای متصل به این نقطه";
+    "مسیرهای مرتبط";
   const relatedDestinations = payload.related_destinations ?? [];
   const relatedDestinationsTitle = payload.related_destinations_title ?? "مقصدهای مشابه";
 

@@ -3,7 +3,7 @@
   "weather_points": {
     "loveh-village": {
       "name": "روستای لوه گلستان",
-      "page_name": "آب‌وهوای روستای لوه گلستان",
+      "page_name": "روستای لوه گلستان",
       "short_label": "روستای لوه",
       "place_type": "village",
       "category_key": "village",
@@ -38,7 +38,7 @@
     },
     "loveh-waterfall": {
       "name": "آبشار لوه",
-      "page_name": "آب‌وهوای آبشار لوه گلستان",
+      "page_name": "آبشار لوه گلستان",
       "short_label": "آبشار لوه",
       "place_type": "waterfall",
       "category_key": "waterfall",
@@ -78,7 +78,7 @@
       "short_label": "پای کار آبشار لوه",
       "place_type": "trailhead",
       "category_key": "landmark",
-      "category": "نقاط مسیر آبشارهای گلستان",
+      "category": "",
       "region": "گالیکش · گلستان",
       "aliases": ["مبدأ مسیر سرچشمهٔ آبشار لوه", "Loveh waterfall trailhead"],
       "identity_summary": "نقطهٔ شروع ترک پیادهٔ ثبت‌شده از محدودهٔ آبشار لوه به سمت سرچشمه؛ مسیر جاده‌ای روستا تا آبشار جزو پیمایش پیاده نیست.",
@@ -103,7 +103,7 @@
       "short_label": "سرچشمهٔ آبشار لوه",
       "place_type": "spring",
       "category_key": "spring",
-      "category": "نقاط مسیر آبشارهای گلستان",
+      "category": "",
       "region": "گالیکش · گلستان",
       "aliases": ["منبع آبشار لوه", "Loveh waterfall source"],
       "identity_summary": "نقطهٔ بالادست ترک پیادهٔ آبشار لوه که در گزارش مسیر به‌عنوان سرچشمهٔ آبشار معرفی شده است.",

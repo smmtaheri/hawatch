@@ -36,7 +36,7 @@
     },
     "shahvar-tash-village": {
       "name": "روستای تاش علیا",
-      "page_name": "روستای تاش علیا؛ مبدأ مسیر شاهوار",
+      "page_name": "روستای تاش علیا",
       "short_label": "تاش علیا",
       "place_type": "village",
       "aliases": ["تاش", "تاش بالا", "روستای تاش", "Tash village", "Tash-e Olya"],
@@ -59,7 +59,7 @@
     },
     "shahvar-pirmishi-trailhead": {
       "name": "پای کار پیرمیشی شاهوار",
-      "page_name": "پای کار پیرمیشی؛ مبدأ مسیر شاهوار",
+      "page_name": "پای کار پیرمیشی",
       "short_label": "پیرمیشی",
       "place_type": "trailhead",
       "aliases": ["چشمه پیرمیشی", "پیرمیشی شاهوار", "پای کار شاهوار", "Pirmishi trailhead"],
@@ -129,7 +129,7 @@
     },
     "shahvar-nakaraman-village": {
       "name": "روستای نکارمن",
-      "page_name": "روستای نکارمن؛ مبدأ مسیر جنوبی شاهوار",
+      "page_name": "روستای نکارمن",
       "short_label": "نکارمن",
       "place_type": "village",
       "aliases": ["نکارمن", "نکارمن شاهرود", "روستا نکارمن", "Nakaraman", "Nekarman"],
@@ -324,7 +324,7 @@
     "tile_name": "شاهوار",
     "name": "قلهٔ شاهوار",
     "short_category": "قله",
-    "category": "قله و مسیرهای البرز شرقی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز شرقی · شاهرود · سمنان",
     "elevation_m": 3945,

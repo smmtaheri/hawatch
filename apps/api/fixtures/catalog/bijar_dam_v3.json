@@ -93,7 +93,7 @@
       "status": "provisional",
       "elevation_source": "مختصات دقیق انتهای ترک ارسالی؛ ارتفاع Open-Meteo GLO-90 DEM در این مختصات ۲۲۲ متر است. ارتفاع خام ترک ۲۰۹ متر صرفاً مرجع هندسه است.",
       "climate": "lake_valley",
-      "category": "نقاط مسیر اسپهبدان تا آبگیر سد بیجار",
+      "category": "",
       "region": "آبگیر سد بیجار · رودبار · گیلان",
       "seo": {
         "title": "آب‌وهوای آبگیر سد بیجار؛ پیش‌بینی هوا در رودبار گیلان | هواچ",
@@ -103,7 +103,7 @@
     },
     "bijar-dam": {
       "name": "سد آیت‌الله بهجت (سد بیجار)",
-      "page_name": "آب‌وهوای سد بیجار گیلان",
+      "page_name": "سد بیجار گیلان",
       "short_label": "سد بیجار",
       "place_type": "lake",
       "category_key": "dam",
@@ -141,7 +141,7 @@
     },
     "shahr-e-bijar": {
       "name": "روستای شهربیجار گیلان",
-      "page_name": "آب‌وهوای روستای شهربیجار گیلان",
+      "page_name": "روستای شهربیجار گیلان",
       "short_label": "شهربیجار",
       "place_type": "village",
       "category_key": "village",

@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-beyrami-catalog-v1",
   "weather_points": {
     "beyrami-gashi-trailhead": {
-      "name": "روستای گشی؛ مبدأ بیرمی",
-      "page_name": "روستای گشی؛ مبدأ مسیر قلهٔ بیرمی",
-      "short_label": "مبدأ گشی",
+      "name": "روستای گشی",
+      "page_name": "روستای گشی",
+      "short_label": "گشی",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": [
@@ -146,7 +146,7 @@
     "tile_name": "بیرمی",
     "name": "قلهٔ بیرمی",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "بیرمی · بوشهر",
     "elevation_m": 1960,

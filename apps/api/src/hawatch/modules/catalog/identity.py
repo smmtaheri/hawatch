@@ -92,39 +92,80 @@ def seo_indexable_for_row(row: Mapping[str, object], profile: Mapping[str, objec
         return False
     return bool((profile or {}).get("seo_indexable", True))
 
-# Public SEO copy must not expose the catalog's stable English enum values.
-# Keep this mapping next to PLACE_TYPES so a newly supported type cannot be
-# rendered accidentally as an implementation detail.  The fallback is
-# intentionally Persian for operator-managed rows with an unknown value.
-PLACE_TYPE_LABELS = {
-    "summit": "قله",
-    "city": "شهر",
-    "village": "روستا",
-    "neighborhood": "محله",
-    "shelter": "پناهگاه",
-    "spring": "چشمه",
-    "pass": "گردنه",
-    "parking": "پارکینگ",
-    "waterfall": "آبشار",
-    "lake": "دریاچه",
-    "meadow": "دشت",
-    "valley": "دره",
-    "ridge": "یال",
-    "landmark": "عارضهٔ شاخص",
-    "trailhead": "مبدأ مسیر",
-    "camp": "اردوگاه",
-    "forest": "جنگل",
-    "beach": "ساحل",
-    "desert": "کویر",
-    "technical_point": "نقطهٔ فنی",
-}
+# Catalog roles and technical classifications stay internal to the data model.
+_PUBLIC_NAME_TRAILING_CLASSIFICATION_RE = re.compile(
+    r"(?P<name>.+?)(?:[،؛:：—–-])\s*[^،؛:：—–-]*(?:مبدأ|مقصد|ابتدای\s+مسیر|شروع\s+مسیر|عارضه|"
+    r"نقطه(?:ٔ|‌|\s)*(?:شاخص|میانی|فنی|مسیر|مبدا|مبدأ|مقصد|نماینده)|نقاط(?:\s+(?:مهم|شاخص|مسیر))?|"
+    r"landmark|waypoint|trailhead)[^،؛:：—–-]*$",
+    re.IGNORECASE,
+)
+_PUBLIC_NAME_LEADING_CLASSIFICATION_RE = re.compile(
+    r"^(?:مبدأ(?:\s+(?:مسیر|پیاده‌روی|پیمایش|کوهستانی|صعود|دسترسی))?|مقصد(?:\s+مسیر)?|ابتدای\s+مسیر|شروع\s+مسیر|"
+    r"عارضه(?:ٔ|‌)?(?:\s+(?:شاخص|ثبت‌شده))?|"
+    r"نقطه(?:ٔ|‌|\s)*(?:شاخص|میانی|فنی|مسیر|مبدا|مبدأ|مقصد)|نقاط(?:\s+(?:مهم|شاخص|مسیر))?|landmark|waypoint|trailhead)\s*[:：—–-]?\s*",
+    re.IGNORECASE,
+)
+_PUBLIC_ROUTE_ROLE_PREFIX_RE = re.compile(
+    r"^(?:مبدأ|مبدا|مقصد)(?:\s+(?:مسیر|پیاده‌روی|پیمایش|کوهستانی|صعود|دسترسی))?\s*[:：—–-]?\s*",
+    re.IGNORECASE,
+)
+_PUBLIC_WEATHER_PREFIX_RE = re.compile(r"^(?:پیش‌بینی\s+)?آب‌?وهوای\s*", re.IGNORECASE)
+_INTERNAL_PUBLIC_CATEGORY_RE = re.compile(
+    r"عارضه|نقطه|نقاط|مبدأ|مبدا|مقصد|شاخص|میانی|فنی|مسیر|\b(?:landmark|waypoint|trailhead)\b",
+    re.IGNORECASE,
+)
 
 
-def place_type_label(value: str | None) -> str:
-    """Return safe Persian copy for a catalog ``place_type`` enum."""
+def public_point_name(value: object) -> str:
+    """Return a concise display name without internal route/type annotations."""
 
-    key = str(value or "").strip().casefold()
-    return PLACE_TYPE_LABELS.get(key, "عارضهٔ ثبت‌شده")
+    text = " ".join(str(value or "").split()).strip()
+    if not text:
+        return ""
+    text = _PUBLIC_WEATHER_PREFIX_RE.sub("", text).strip()
+    trailing = _PUBLIC_NAME_TRAILING_CLASSIFICATION_RE.match(text)
+    if trailing:
+        text = trailing.group("name").strip()
+    text = _PUBLIC_NAME_LEADING_CLASSIFICATION_RE.sub("", text).strip(" ؛،,:—–-")
+    return text
+
+
+def public_point_display_name(point) -> str:
+    """Choose the best available canonical label for a public point surface."""
+
+    candidates = (point.page_name, point.name, point.short_label)
+    for candidate in candidates:
+        text = " ".join(str(candidate or "").split()).strip()
+        if text and not _PUBLIC_NAME_LEADING_CLASSIFICATION_RE.match(text):
+            cleaned = public_point_name(text)
+            if cleaned:
+                return cleaned
+    for candidate in candidates:
+        if candidate:
+            cleaned = public_point_name(candidate)
+            if cleaned:
+                return cleaned
+    return ""
+
+
+def public_route_label(value: object) -> str:
+    """Clean route labels that accidentally include a start/end role prefix."""
+
+    text = " ".join(str(value or "").split()).strip()
+    if not text:
+        return ""
+    if re.match(r"^مبدأ\s+مسیر\b", text, re.IGNORECASE) and "؛" in text:
+        text = text.rsplit("؛", 1)[-1].strip()
+    else:
+        text = _PUBLIC_ROUTE_ROLE_PREFIX_RE.sub("", text).strip()
+    return public_point_name(text)
+
+
+def public_category_label(value: object) -> str:
+    """Suppress internal graph labels while preserving real place categories."""
+
+    text = " ".join(str(value or "").split()).strip()
+    return "" if _INTERNAL_PUBLIC_CATEGORY_RE.search(text) else text
 
 
 ROUTE_SLUG_MAP = {
@@ -467,7 +508,7 @@ def metadata_for_point(
     name_status = str(override.get("name_status") or row.get("name_status") or "descriptive")
     summary = str(
         row.get("identity_summary")
-        or f"{page_name}؛ نقطهٔ {place_type_label(place_type)} در محدودهٔ {primary_label or 'مسیر ثبت‌شده'}"
+        or f"{page_name}؛ در محدودهٔ {primary_label or 'مسیر ثبت‌شده'}"
     )
     return {
         "name": name,

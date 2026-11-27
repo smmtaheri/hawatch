@@ -35,7 +35,7 @@
     },
     "hezar-masjed-chaharrah": {
       "name": "روستای چهارراه لاین",
-      "page_name": "روستای چهارراه لاین؛ مبدأ مسیر هزارمسجد",
+      "page_name": "روستای چهارراه لاین",
       "short_label": "چهارراه لاین",
       "place_type": "village",
       "category_key": "village",
@@ -147,7 +147,7 @@
     "tile_name": "هزارمسجد",
     "name": "قلهٔ هزارمسجد خراسان رضوی",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "هزارمسجد · کلات · خراسان رضوی",
     "elevation_m": 3127,

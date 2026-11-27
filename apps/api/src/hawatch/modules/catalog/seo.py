@@ -7,15 +7,22 @@ claim, date range, or editorial paragraph is invented for a sparse record.
 
 from __future__ import annotations
 
+import re
 from dataclasses import dataclass
 from django.conf import settings
 from django.utils import timezone as django_timezone
 
 from hawatch.common.time import estimate_route_duration_minutes, to_fa_digits
 from hawatch.modules.routes.timing import route_mean_elevation_m
-from hawatch.modules.catalog.identity import place_type_label
+from hawatch.modules.catalog.identity import public_point_display_name, public_route_label
 from hawatch.modules.forecasts.models import ForecastRecord, WeatherPoint
 from hawatch.modules.routes.models import Route
+
+
+_INTERNAL_COPY_RE = re.compile(
+    r"عارضه|نقطه|نقاط|مبدأ|مبدا|مقصد|\b(?:landmark|waypoint|trailhead)\b",
+    re.IGNORECASE,
+)
 
 
 def _bounded_copy(value: str, limit: int) -> str:
@@ -54,16 +61,9 @@ def point_forecast_context(point: WeatherPoint) -> ForecastSeoContext:
 
 
 def point_subject(point: WeatherPoint) -> str:
-    """Use a localized type once, without making ``قلهٔ قلهٔ …``."""
+    """Use the place's own name; catalog type and route role stay internal."""
 
-    name = point.page_name or point.name
-    place_type = place_type_label(point.place_type)
-    # An indexable trailhead is an independently named destination/access
-    # point. Its curated page name is already the public subject; prepending
-    # the generic "مبدأ مسیر" label makes its title/subtitle disagree with H1.
-    if point.place_type == "trailhead" and point.seo_indexable:
-        return name
-    return name if place_type in name else f"{place_type} {name}"
+    return public_point_display_name(point)
 
 
 def point_subtitle(point: WeatherPoint) -> str:
@@ -77,7 +77,8 @@ def point_subtitle(point: WeatherPoint) -> str:
 def point_seo_copy(point: WeatherPoint) -> dict[str, str | None]:
     forecast = point_forecast_context(point)
     subtitle = point_subtitle(point)
-    description = f"پیش‌بینی آب‌وهوای {point_subject(point)}"
+    subject = point_subject(point)
+    description = f"پیش‌بینی آب‌وهوای {subject}"
     if point.elevation_m is not None:
         description += f" در ارتفاع {to_fa_digits(point.elevation_m)} متر"
     if point.region:
@@ -89,18 +90,31 @@ def point_seo_copy(point: WeatherPoint) -> dict[str, str | None]:
             f"{forecast.icon or ''} {forecast.condition_label}؛ حدود "
             f"{to_fa_digits(forecast.temperature_c)} درجه در نزدیک‌ترین بازهٔ پیش‌بینی."
         ).strip()
+    seo_title = point.seo_title.strip()
+    seo_description = point.seo_description.strip()
+    seo_content = point.seo_content.strip()
+    if _INTERNAL_COPY_RE.search(seo_title):
+        seo_title = ""
+    if _INTERNAL_COPY_RE.search(seo_description):
+        seo_description = ""
+    if _INTERNAL_COPY_RE.search(seo_content):
+        seo_content = ""
     return {
-        "title": _bounded_copy(point.seo_title.strip() or f"آب‌وهوای {point_subject(point)}؛ دما، باد و بارش | هواچ", 160),
-        "description": _bounded_copy(point.seo_description.strip() or description, 320),
+        "title": _bounded_copy(seo_title or f"آب‌وهوای {subject}؛ دما، باد و بارش | هواچ", 160),
+        "description": _bounded_copy(seo_description or description, 320),
         "subtitle": subtitle,
-        "h1": f"آب‌وهوای {point.page_name or point.name}",
-        "content": point.seo_content.strip() or None,
+        "h1": f"آب‌وهوای {subject}",
+        "content": seo_content or None,
         "forecast_summary": forecast_summary,
     }
 
 
 def route_seo_copy(route: Route, *, points=None) -> dict[str, str | None]:
-    subject = route.title
+    subject = public_route_label(route.title)
+    origin = public_route_label(route.origin)
+    target = public_route_label(route.target_label)
+    if route.origin_weather_point_id:
+        origin = public_point_display_name(route.origin_weather_point)
     route_subject = subject if subject.startswith("مسیر") else f"مسیر {subject}"
     route_points = points if points is not None else list(route.points.select_related("weather_point").all())
     duration_minutes = estimate_route_duration_minutes(
@@ -112,7 +126,7 @@ def route_seo_copy(route: Route, *, points=None) -> dict[str, str | None]:
         fallback_medium_minutes=route.one_way_minutes,
     )
     duration = f"زمان یک‌طرفه حدود {to_fa_digits(duration_minutes)} دقیقه" if duration_minutes else None
-    subtitle = f"پیش‌بینی آب‌وهوای {route_subject} از {route.origin} تا {route.target_label}"
+    subtitle = f"پیش‌بینی آب‌وهوای {route_subject} از {origin} تا {target}"
     pieces = [subtitle]
     if route.region:
         pieces.append(f"منطقهٔ {route.region}")
@@ -120,18 +134,27 @@ def route_seo_copy(route: Route, *, points=None) -> dict[str, str | None]:
         pieces.append(f"مسافت {to_fa_digits(route.distance_km)} کیلومتر")
     if duration:
         pieces.append(duration)
-    description = "؛ ".join(pieces) + "؛ وضعیت ساعتی نقاط مسیر."
+    description = "؛ ".join(pieces) + "؛ وضعیت ساعتی در طول مسیر."
     forecast = point_forecast_context(route.target_weather_point) if route.target_weather_point_id else None
     forecast_summary = None
     if forecast and forecast.temperature_c is not None and forecast.condition_label:
         forecast_summary = (
             f"{forecast.icon or ''} {forecast.condition_label}؛ حدود "
-            f"{to_fa_digits(forecast.temperature_c)} درجه در نزدیک‌ترین بازهٔ مقصد."
+            f"{to_fa_digits(forecast.temperature_c)} درجه در نزدیک‌ترین بازهٔ مسیر."
         ).strip()
+    seo_title = route.seo_title.strip()
+    seo_description = route.seo_description.strip()
+    seo_content = route.seo_content.strip()
+    if _INTERNAL_COPY_RE.search(seo_title):
+        seo_title = ""
+    if _INTERNAL_COPY_RE.search(seo_description):
+        seo_description = ""
+    if _INTERNAL_COPY_RE.search(seo_content):
+        seo_content = ""
     return {
-        "title": _bounded_copy(route.seo_title.strip() or f"آب‌وهوای {route_subject} | هواچ", 160),
-        "description": _bounded_copy(route.seo_description.strip() or description, 320),
+        "title": _bounded_copy(seo_title or f"آب‌وهوای {route_subject} | هواچ", 160),
+        "description": _bounded_copy(seo_description or description, 320),
         "subtitle": subtitle,
-        "content": route.seo_content.strip() or None,
+        "content": seo_content or None,
         "forecast_summary": forecast_summary,
     }

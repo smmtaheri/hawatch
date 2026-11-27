@@ -2,9 +2,9 @@
   "catalog_version": "hawatch-qoli-zolikhah-catalog-v1",
   "weather_points": {
     "qoli-zolikhah-best-trailhead": {
-      "name": "قرارگاه کوهنوردی روستای بست؛ مبدأ چهل‌چشمه",
-      "page_name": "قرارگاه روستای بست؛ مبدأ مسیر قولی‌زلیخا",
-      "short_label": "مبدأ بست",
+      "name": "قرارگاه کوهنوردی روستای بست",
+      "page_name": "قرارگاه کوهنوردی روستای بست",
+      "short_label": "قرارگاه بست",
       "place_type": "trailhead",
       "category_key": "mountain",
       "aliases": ["روستای بست", "خانهٔ کوهنوردی بست", "مبدأ چهل‌چشمه", "Best trailhead"],
@@ -170,7 +170,7 @@
     "tile_name": "قولی‌زلیخا",
     "name": "قلهٔ قولی‌زلیخا (چهل‌چشمه)",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "چهل‌چشمه · کردستان",
     "elevation_m": 3180,

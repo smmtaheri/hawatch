@@ -78,7 +78,6 @@
                     {% for destination in page.destinations %}
                       <li>
                         <a href="{{ destination.href }}">{{ destination.name }}</a>
-                        {% if destination.place_type %} — {{ destination.place_type }}{% endif %}
                         {% if destination.region %} · {{ destination.region }}{% endif %}
                       </li>
                     {% endfor %}
@@ -105,8 +104,6 @@
             {% elif page.kind == "point" %}
               <dl>
                 <div><dt>منطقه</dt><dd>{{ page.region }}</dd></div>
-                <div><dt>دسته‌بندی</dt><dd>{{ page.category }}</dd></div>
-                <div><dt>نوع نقطه</dt><dd>{{ page.place_type }}</dd></div>
                 <div><dt>ارتفاع</dt><dd>{{ page.elevation }}</dd></div>
               </dl>
               {% if page.routes %}
@@ -151,15 +148,15 @@
               {% endif %}
             {% elif page.kind == "route" %}
               <dl>
-                <div><dt>مبدأ</dt><dd>{% if page.origin_href %}<a href="{{ page.origin_href }}">{{ page.origin }}</a>{% else %}{{ page.origin }}{% endif %}</dd></div>
-                <div><dt>مقصد</dt><dd>{% if page.target_href %}<a href="{{ page.target_href }}">{{ page.target }}</a>{% else %}{{ page.target }}{% endif %}</dd></div>
+                <div><dt>از</dt><dd>{% if page.origin_href %}<a href="{{ page.origin_href }}">{{ page.origin }}</a>{% else %}{{ page.origin }}{% endif %}</dd></div>
+                <div><dt>تا</dt><dd>{% if page.target_href %}<a href="{{ page.target_href }}">{{ page.target }}</a>{% else %}{{ page.target }}{% endif %}</dd></div>
                 <div><dt>منطقه</dt><dd>{{ page.region }}</dd></div>
                 {% if page.distance %}<div><dt>مسافت</dt><dd>{{ page.distance }}</dd></div>{% endif %}
                 {% if page.ascent %}<div><dt>صعود</dt><dd>{{ page.ascent }}</dd></div>{% endif %}
               </dl>
               {% if page.points %}
                 <section aria-labelledby="seo-route-points">
-                  <h2 id="seo-route-points">نقاط مهم مسیر</h2>
+                  <h2 id="seo-route-points">در طول مسیر</h2>
                   <ol>
                     {% for point in page.points %}
                       <li><a href="{{ point.href }}">{{ point.name }}</a></li>
@@ -168,10 +165,10 @@
                 </section>
               {% endif %}
             {% endif %}
-            {% if page.seo_content or page.identity_summary %}
+            {% if page.seo_content %}
               <details>
                 <summary>اطلاعات تکمیلی</summary>
-                <p>{% if page.seo_content %}{{ page.seo_content|linebreaksbr }}{% else %}{{ page.identity_summary }}{% endif %}</p>
+                <p>{{ page.seo_content|linebreaksbr }}</p>
               </details>
             {% endif %}
           {% endif %}

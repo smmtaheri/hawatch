@@ -48,7 +48,7 @@
     },
     "klavan-village": {
       "name": "روستای کلوان",
-      "page_name": "روستای کلوان؛ مبدأ مسیر کهار و ناز",
+      "page_name": "روستای کلوان",
       "short_label": "کلوان",
       "place_type": "village",
       "aliases": ["کلوان", "روستای کلوان", "Kelavan", "Kolvan"],
@@ -193,7 +193,7 @@
     "tile_name": "کهار",
     "name": "قلهٔ کهار",
     "short_category": "قله",
-    "category": "قله و مسیرهای کوهستانی",
+    "category": "",
     "category_key": "mountain",
     "region": "البرز غربی · آسارا",
     "elevation_m": 3981,

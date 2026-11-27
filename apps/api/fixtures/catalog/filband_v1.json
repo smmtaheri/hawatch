@@ -3,7 +3,7 @@
   "weather_points": {
     "filband-village": {
       "name": "روستای فیلبند",
-      "page_name": "آب‌وهوای روستای فیلبند مازندران",
+      "page_name": "روستای فیلبند مازندران",
       "short_label": "روستای فیلبند",
       "place_type": "village",
       "category_key": "village",
@@ -33,7 +33,7 @@
     },
     "sangchal-village": {
       "name": "روستای سنگچال",
-      "page_name": "آب‌وهوای روستای سنگچال آمل",
+      "page_name": "روستای سنگچال آمل",
       "short_label": "روستای سنگچال",
       "place_type": "village",
       "category_key": "village",
@@ -63,7 +63,7 @@
     },
     "sheikh-musa-village": {
       "name": "روستای شیخ موسی",
-      "page_name": "آب‌وهوای روستای شیخ موسی مازندران",
+      "page_name": "روستای شیخ موسی مازندران",
       "short_label": "روستای شیخ موسی",
       "place_type": "village",
       "category_key": "village",
@@ -93,7 +93,7 @@
     },
     "hesin-bon": {
       "name": "قلهٔ حصین‌بن",
-      "page_name": "آب‌وهوای قلهٔ حصین‌بن فیلبند",
+      "page_name": "قلهٔ حصین‌بن فیلبند",
       "short_label": "حصین‌بن",
       "place_type": "summit",
       "category_key": "mountain",
@@ -123,7 +123,7 @@
     },
     "espeh-rez": {
       "name": "قلهٔ اسپه‌رز",
-      "page_name": "آب‌وهوای قلهٔ اسپه‌رز فیلبند",
+      "page_name": "قلهٔ اسپه‌رز فیلبند",
       "short_label": "اسپه‌رز",
       "place_type": "summit",
       "category_key": "mountain",

@@ -3,7 +3,7 @@
   "weather_points": {
     "flakdeh-hot-spring": {
       "name": "آبگرم فلکده",
-      "page_name": "آب‌وهوای آبگرم فلکده تنکابن",
+      "page_name": "آبگرم فلکده تنکابن",
       "short_label": "آبگرم فلکده",
       "place_type": "spring",
       "aliases": ["آب گرم فلکده", "فلکده", "Falakdeh hot spring"],
@@ -25,7 +25,7 @@
     },
     "liresar-village": {
       "name": "روستای لیره‌سر",
-      "page_name": "آب‌وهوای روستای لیره‌سر تنکابن",
+      "page_name": "روستای لیره‌سر تنکابن",
       "short_label": "لیره‌سر",
       "place_type": "village",
       "aliases": ["لیره سر", "روستای لیره‌سر", "Liresar"],
@@ -47,7 +47,7 @@
     },
     "dohezar-forest": {
       "name": "جنگل دوهزار",
-      "page_name": "آب‌وهوای جنگل دوهزار تنکابن",
+      "page_name": "جنگل دوهزار تنکابن",
       "short_label": "جنگل دوهزار",
       "place_type": "forest",
       "aliases": ["دوهزار تنکابن", "جنگل دو هزار", "Do Hezar forest"],
@@ -69,7 +69,7 @@
     },
     "sehezar-forest": {
       "name": "جنگل سه‌هزار",
-      "page_name": "آب‌وهوای جنگل سه‌هزار تنکابن",
+      "page_name": "جنگل سه‌هزار تنکابن",
       "short_label": "جنگل سه‌هزار",
       "place_type": "forest",
       "aliases": ["سه هزار تنکابن", "جنگل سه هزار", "Se Hezar forest"],
@@ -91,7 +91,7 @@
     },
     "chaldareh-forest-park": {
       "name": "پارک جنگلی چالدره",
-      "page_name": "آب‌وهوای پارک جنگلی چالدره تنکابن",
+      "page_name": "پارک جنگلی چالدره تنکابن",
       "short_label": "پارک جنگلی چالدره",
       "place_type": "forest",
       "aliases": ["چالدره", "پارک چالدره", "Chaldareh Forest Park"],
@@ -113,7 +113,7 @@
     },
     "maran-village": {
       "name": "روستای مران",
-      "page_name": "آب‌وهوای روستای مران تنکابن",
+      "page_name": "روستای مران تنکابن",
       "short_label": "روستای مران",
       "place_type": "village",
       "aliases": ["مران", "روستای مران", "Maran village"],
@@ -135,7 +135,7 @@
     },
     "yuj-village": {
       "name": "روستای یوج",
-      "page_name": "آب‌وهوای روستای یوج تنکابن",
+      "page_name": "روستای یوج تنکابن",
       "short_label": "روستای یوج",
       "place_type": "village",
       "aliases": ["یوج", "روستای یوج", "Yuj village"],
@@ -157,7 +157,7 @@
     },
     "sarbalan-village": {
       "name": "روستای سربالان",
-      "page_name": "آب‌وهوای روستای سربالان تنکابن",
+      "page_name": "روستای سربالان تنکابن",
       "short_label": "روستای سربالان",
       "place_type": "village",
       "aliases": ["سربالان", "روستای سربالان", "Sarbalan village"],
@@ -179,7 +179,7 @@
     },
     "derjan-village": {
       "name": "روستای درجان",
-      "page_name": "آب‌وهوای روستای درجان سه‌هزار",
+      "page_name": "روستای درجان سه‌هزار",
       "short_label": "روستای درجان",
       "place_type": "village",
       "aliases": ["درجان", "روستای درجان", "Derjan village"],
@@ -201,7 +201,7 @@
     },
     "derjan-karn": {
       "name": "کَرن سه‌هزار",
-      "page_name": "کَرن؛ عارضهٔ میانی مسیر آبگرم سه‌هزار",
+      "page_name": "کَرن",
       "short_label": "کَرن سه‌هزار",
       "place_type": "landmark",
       "aliases": ["Karn", "کافه کرن"],
@@ -218,7 +218,7 @@
       "elevation_source": "waypoint کرن در ترک درجان–آبگرم؛ ارتفاع از Open-Meteo GLO-90 DEM.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر سه‌هزار",
+      "category": "",
       "region": "سه‌هزار · تنکابن"
     },
     "derjan-wooden-bridge": {
@@ -240,12 +240,12 @@
       "elevation_source": "waypoint پل چوبی در ترک درجان–آبگرم؛ ارتفاع از Open-Meteo GLO-90 DEM.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر سه‌هزار",
+      "category": "",
       "region": "سه‌هزار · تنکابن"
     },
     "sehezar-hot-spring": {
       "name": "آبگرم سه‌هزار",
-      "page_name": "آب‌وهوای آبگرم سه‌هزار",
+      "page_name": "آبگرم سه‌هزار",
       "short_label": "آبگرم سه‌هزار",
       "place_type": "spring",
       "aliases": ["آب گرم سه هزار", "آبگرم درجان", "Sehezar hot spring"],
@@ -284,7 +284,7 @@
       "elevation_source": "waypoint پل در ترک مران–آبشار؛ ارتفاع از Open-Meteo GLO-90 DEM.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر آبشار مران",
+      "category": "",
       "region": "مران · سه‌هزار · تنکابن"
     },
     "maran-waterfall-river-crossing": {
@@ -306,12 +306,12 @@
       "elevation_source": "waypoint گذر رودخانه در ترک مران–آبشار؛ ارتفاع از Open-Meteo GLO-90 DEM.",
       "climate": "forest_fog",
       "category_key": "landmark",
-      "category": "نقاط مسیر آبشار مران",
+      "category": "",
       "region": "مران · سه‌هزار · تنکابن"
     },
     "maran-arous-waterfall": {
       "name": "آبشار مران (عروس)",
-      "page_name": "آب‌وهوای آبشار مران یا آبشار عروس",
+      "page_name": "آبشار مران یا آبشار عروس",
       "short_label": "آبشار مران",
       "place_type": "waterfall",
       "aliases": ["آبشار عروس", "آبشار خبکندی", "Maran waterfall", "Arous waterfall"],
@@ -333,7 +333,7 @@
     },
     "sang-bon-cheshmeh-waterfall": {
       "name": "آبشار سنگ‌بن‌چشمه",
-      "page_name": "آب‌وهوای آبشار سنگ‌بن‌چشمه تنکابن",
+      "page_name": "آبشار سنگ‌بن‌چشمه تنکابن",
       "short_label": "آبشار سنگ‌بن‌چشمه",
       "place_type": "waterfall",
       "aliases": ["آبشار سنگ بن چشمه", "Sang Bon Cheshmeh waterfall"],
@@ -355,7 +355,7 @@
     },
     "shanetrash-village": {
       "name": "روستای شانه‌تراش",
-      "page_name": "آب‌وهوای روستای شانه‌تراش دوهزار",
+      "page_name": "روستای شانه‌تراش دوهزار",
       "short_label": "شانه‌تراش",
       "place_type": "village",
       "aliases": ["شانه تراش", "روستای شانه‌تراش", "Shaneh Tarash"],
@@ -377,7 +377,7 @@
     },
     "gerdkuh": {
       "name": "قلهٔ گردکوه دوهزار",
-      "page_name": "آب‌وهوای قلهٔ گردکوه دوهزار",
+      "page_name": "قلهٔ گردکوه دوهزار",
       "short_label": "گردکوه",
       "place_type": "summit",
       "aliases": ["قله گردکوه", "گردکوه تنکابن", "Gerdkuh"],

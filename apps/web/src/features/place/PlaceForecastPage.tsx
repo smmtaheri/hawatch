@@ -70,7 +70,7 @@ function PlaceForecastPage({ kind }: { kind: PlaceKind }) {
   if (status === "missing")
     return (
       <NotFoundPage
-        title="نقطه پیدا نشد"
+        title="صفحه پیدا نشد"
         detail="از جست‌وجوی خانه نام دیگری را امتحان کن."
       />
     );
